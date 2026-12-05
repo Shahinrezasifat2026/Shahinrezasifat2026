@@ -208,6 +208,8 @@ button {
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--text-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -975,8 +977,13 @@ button {
   }
 }
 
+@media (max-width: 860px) {
+  .nav-links {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
-  .nav-links,
   .cmd-trigger {
     display: none;
   }
