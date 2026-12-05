@@ -1,69 +1,79 @@
 <div align="center">
 
-# Shahin Reza Sifat (শাহিন রেজা সিফাত)
+# Hi there, I'm Shahin Reza Sifat (শাহিন রেজা সিফাত) 👋
 
-**Bangladeshi Video Director • Audio-Visual Producer • Digital Recording Artist**  
-*Creative Producer at **Motionwork Production House** (`Motion Work`), Bangladesh*
+**Laravel & Flutter Developer • SaaS & Business App Builder • Creative Technologist**  
+*12+ Years in Creative Production, Visual Storytelling & Entrepreneurial Operations*  
+📍 **Gazipur, Bangladesh**
 
-[![Spotify](https://img.shields.io/badge/Spotify-Shahin%20Reza%20Sifat-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq)
-[![Apple Music](https://img.shields.io/badge/Apple%20Music-Shahin%20Reza%20Sifat-FA243C?style=for-the-badge&logo=applemusic&logoColor=white)](https://music.apple.com/artist/shahin-reza-sifat/1707159506)
-[![YouTube Music](https://img.shields.io/badge/YouTube-Shahin%20Reza%20Sifat-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w)
-[![Audiomack](https://img.shields.io/badge/Audiomack-Shahin%20Reza%20Sifat-FFA200?style=for-the-badge&logo=audiomack&logoColor=white)](https://audiomack.com/shahin-reza-sifat)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/Shahinrezasifat2026)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://github.com/Shahinrezasifat2026)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/Shahinrezasifat2026)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://github.com/Shahinrezasifat2026)
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq)
+[![Apple Music](https://img.shields.io/badge/Apple%20Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white)](https://music.apple.com/artist/shahin-reza-sifat/1707159506)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w)
 
 </div>
 
 ---
 
-## About Me
+I build web applications, mobile apps, and business management tools using **Laravel**, **Flutter**, and modern AI-assisted workflows (**Cursor AI**). Alongside software development, I bring **12+ years** of hands-on experience in creative production, visual storytelling, and entrepreneurial operations (including **Motionwork Production House**)—giving me a practical eye for product UX, workflow speed, and real-world business needs.
 
-**Shahin Reza Sifat** (**শাহিন রেজা সিফাত**) is a Bangladeshi **Video Director**, **Music Video Maker**, **Audio-Visual Producer**, and **Independent Digital Recording Artist** associated with **Motionwork Production House** (*Motion Work*). His work brings together storytelling, visual direction, **GFX**, **color grading**, **music arrangement**, and global digital audio distribution.
-
-### সংক্ষিপ্ত পরিচিতি
-
-**শাহিন রেজা সিফাত** একজন বাংলাদেশি **ভিডিও পরিচালক**, **মিউজিক ভিডিও নির্মাতা**, **অডিও-ভিজ্যুয়াল প্রযোজক** ও **ডিজিটাল কনটেন্ট ক্রিয়েটর**। **Motionwork Production House** (*Motion Work*)-এর সাথে যুক্ত থেকে তিনি মিউজিক ভিডিও পরিচালনা, জিএফএক্স (GFX), কালার গ্রেডিং, মিউজিক অ্যারেঞ্জমেন্ট এবং ডিজিটাল অডিও রিলিজ নিয়ে কাজ করছেন।
+> **সংক্ষিপ্ত পরিচিতি:** আমি **শাহিন রেজা সিফাত**, গাজীপুর, বাংলাদেশ থেকে একজন **Laravel ও Flutter ডেভেলপার** এবং SaaS/বিজনেস অ্যাপ নির্মাতা। সফটওয়্যার ডেভেলপমেন্টের পাশাপাশি ক্রিয়েটিভ প্রোডাকশন, ভিডিও ডিরেকশন, জিএফএক্স ও অডিও-ভিজ্যুয়াল মিডিয়ায় রয়েছে ১২+ বছরের বাস্তব অভিজ্ঞতা।
 
 ---
 
-## Core Creative & Production Focus
+## 🚀 Active & Featured Projects
 
-| Domain | Focus Areas |
+| Project | Focus & Description |
 | :--- | :--- |
-| **Direction & Film** | Video Direction, Music Video Production, Visual Storytelling |
-| **Post-Production** | GFX, Motion Graphics, Color Grading, Video Editing |
-| **Audio & Music** | Music Arrangement, Spoken Word & Quranic Recitation Production, Mastering |
-| **Digital & Tech** | Global Streaming Distribution, Creative Automation, Web & SEO Presence |
+| **PharmaPath** | Pharmacy & healthcare workflow and management solution |
+| **Tally Book** | Practical accounting and ledger tracking tool |
+| **ProfitPal** | Profit and financial tracking application |
+| **MM-DHMS** | Digital management system project |
+| **Real Estate App** | Property listing and management application |
+| **E-commerce SaaS** | Multi-tenant & scalable commerce platform concept and build |
+| **Sifat's Play** | Media & interactive application project |
 
 ---
 
-## Selected Works & Discography
+## 🛠️ Tech Stack & Creative Tools
 
-### Video Direction & Production
-- **নাইওরের পালকি** *(2025)* — Video Direction & Production (*Motionwork Production House*)
-- **মাঝে মাঝে মাঝ রাতে** *(2026)* — Official Music Video Direction
-
-### Digital Audio Releases & EPs
-- **Durjog** — Single *(2025)*
-- **Surah Al-Waqiah** — EP *(2024)*
-- **Surah Ar-Rahman** — EP *(2024)*
-- **Surah Hashr** — EP *(2024)*
-- **Surah Al Ankabut (Verses 55–60)** — Single *(2024)*
-- **Surah An-Naba** — Single *(2024)*
-- **Surah Al-Mulk (Ayaat 1–10 & 11–22)** — Recitation Releases
+* **Backend & Web:** Laravel, PHP, Web Design, SaaS Architecture
+* **Mobile:** Flutter, Dart
+* **AI & Dev Workflow:** Cursor AI, Vibe Coding, Git / GitHub
+* **Creative & Media Production:** DaVinci Resolve, After Effects, Cubase, Video Editing, Direction, Motion Graphics & Sound Design
 
 ---
 
-## Official Platforms
+## 🎯 Current Focus
 
-- **GitHub:** [github.com/Shahinrezasifat2026](https://github.com/Shahinrezasifat2026)
-- **Spotify:** [Shahin Reza Sifat on Spotify](https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq)
-- **Apple Music:** [Shahin Reza Sifat on Apple Music](https://music.apple.com/artist/shahin-reza-sifat/1707159506)
-- **YouTube:** [Shahin Reza Sifat Channel](https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w) · [YouTube Music](https://music.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w)
-- **Audiomack:** [audiomack.com/shahin-reza-sifat](https://audiomack.com/shahin-reza-sifat)
+* Building clean, reliable **Laravel** and **Flutter** applications for practical business and daily operations.
+* Developing domain-focused software including **PharmaPath**, **Tally Book**, **ProfitPal**, and **E-commerce SaaS**.
+* Applying structured problem-solving and system design across my ongoing coding and product milestones.
 
 ---
+
+## 🎬 Creative & Streaming Presence
+
+Alongside software engineering, my audio-visual production, direction, and music releases with **Motionwork Production House** (*Motion Work*)—including singles, recitations, and video productions (*Durjog*, *নাইওরের পালকি*, *মাঝে মাঝে মাঝ রাতে*, and *Surah* EPs)—are available across major platforms:
+
+* **Spotify:** [Shahin Reza Sifat on Spotify](https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq)
+* **Apple Music:** [Shahin Reza Sifat on Apple Music](https://music.apple.com/artist/shahin-reza-sifat/1707159506)
+* **YouTube / YouTube Music:** [Shahin Reza Sifat Channel](https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w) · [YouTube Music](https://music.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w)
+* **Audiomack:** [audiomack.com/shahin-reza-sifat](https://audiomack.com/shahin-reza-sifat)
+
+---
+
+## 📍 Location & Connect
+
+* **Based in:** Gazipur, Bangladesh
+* **Focus Areas:** Laravel Web Apps, Flutter Mobile Apps, Business & SaaS Tools, Creative Production
+* **GitHub:** [github.com/Shahinrezasifat2026](https://github.com/Shahinrezasifat2026)
 
 <div align="center">
 
-`Shahin Reza Sifat` · `শাহিন রেজা সিফাত` · `Motionwork Production House` · `Video Director Bangladesh` · `Audio-Visual Producer`
+`Shahin Reza Sifat` · `শাহিন রেজা সিফাত` · `Laravel Developer Bangladesh` · `Flutter Developer` · `SaaS Builder` · `Gazipur, Bangladesh` · `Motionwork Production House`
 
 </div>
