@@ -1,19 +1,61 @@
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 
-:root {
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
   --bg: #09090b;
-  --bg-subtle: #111114;
+  --bg-sheen: rgba(255, 255, 255, 0.075);
+  --grid-line: rgba(255, 255, 255, 0.02);
   --glass-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
   --glass-bg-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.032) 100%);
   --glass-border: rgba(255, 255, 255, 0.09);
   --glass-border-hover: rgba(255, 255, 255, 0.22);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.11);
+  --glass-shadow: 0 20px 48px -28px rgba(0, 0, 0, 0.85);
+  --nav-bg: rgba(14, 14, 18, 0.72);
+  --nav-border: rgba(255, 255, 255, 0.10);
+  --nav-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 14px 36px -18px rgba(0, 0, 0, 0.9);
+  --surface-subtle: rgba(255, 255, 255, 0.045);
+  --surface-subtle-hover: rgba(255, 255, 255, 0.085);
+  --surface-border: rgba(255, 255, 255, 0.10);
+  --pill-active-bg: rgba(255, 255, 255, 0.12);
   --text-primary: #fafafa;
+  --text-body: #d4d4d8;
   --text-secondary: #a1a1aa;
   --text-muted: #71717a;
+  --btn-primary-bg: #fafafa;
+  --btn-primary-text: #09090b;
+  --divider-line: rgba(255, 255, 255, 0.07);
   --radius-lg: 20px;
   --radius-md: 14px;
   --max-width: 1080px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f4f6;
+  --bg-sheen: rgba(255, 255, 255, 0.92);
+  --grid-line: rgba(9, 9, 11, 0.032);
+  --glass-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.56) 100%);
+  --glass-bg-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.72) 100%);
+  --glass-border: rgba(9, 9, 11, 0.085);
+  --glass-border-hover: rgba(9, 9, 11, 0.19);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --glass-shadow: 0 18px 42px -26px rgba(9, 9, 11, 0.16);
+  --nav-bg: rgba(255, 255, 255, 0.72);
+  --nav-border: rgba(9, 9, 11, 0.09);
+  --nav-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 12px 30px -18px rgba(9, 9, 11, 0.14);
+  --surface-subtle: rgba(9, 9, 11, 0.04);
+  --surface-subtle-hover: rgba(9, 9, 11, 0.075);
+  --surface-border: rgba(9, 9, 11, 0.09);
+  --pill-active-bg: rgba(255, 255, 255, 0.95);
+  --text-primary: #09090b;
+  --text-body: #27272a;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --btn-primary-bg: #09090b;
+  --btn-primary-text: #fafafa;
+  --divider-line: rgba(9, 9, 11, 0.08);
 }
 
 *,
@@ -26,22 +68,22 @@
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
 }
 
 body {
   font-family: 'Inter', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: var(--bg);
   background-image:
-    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(255, 255, 255, 0.075), transparent 70%),
-    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    radial-gradient(ellipse 80% 45% at 50% -10%, var(--bg-sheen), transparent 70%),
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 100% 100%, 64px 64px, 64px 64px;
   background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 h1, h2, h3, h4 {
@@ -67,11 +109,15 @@ button {
 /* Frosted Glass Surface */
 .glass {
   background: var(--glass-bg);
-  backdrop-filter: blur(24px) saturate(150%);
-  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(155%);
+  -webkit-backdrop-filter: blur(24px) saturate(155%);
   border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-highlight), 0 20px 48px -28px rgba(0, 0, 0, 0.85);
-  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, background 0.24s ease;
+  box-shadow: var(--glass-highlight), var(--glass-shadow);
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.24s ease,
+    background 0.24s ease,
+    box-shadow 0.24s ease;
 }
 
 .glass-interactive:hover {
@@ -92,17 +138,18 @@ button {
   max-width: var(--max-width);
   margin: 0 auto;
   height: 56px;
-  padding: 0 18px;
+  padding: 0 16px;
   border-radius: 999px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(14, 14, 18, 0.72);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 14px 36px -18px rgba(0, 0, 0, 0.9);
+  background: var(--nav-bg);
+  backdrop-filter: blur(24px) saturate(165%);
+  -webkit-backdrop-filter: blur(24px) saturate(165%);
+  border: 1px solid var(--nav-border);
+  box-shadow: var(--nav-shadow);
+  transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .brand {
@@ -120,8 +167,8 @@ button {
   border-radius: 8px;
   display: grid;
   place-items: center;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -149,13 +196,32 @@ button {
   gap: 8px;
 }
 
+.icon-btn {
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  color: var(--text-secondary);
+  transition: all 0.18s ease;
+}
+
+.icon-btn:hover {
+  color: var(--text-primary);
+  background: var(--surface-subtle-hover);
+  border-color: var(--glass-border-hover);
+}
+
 .lang-toggle {
   cursor: pointer;
   height: 32px;
   padding: 0 12px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   color: var(--text-secondary);
   font-size: 0.8rem;
   font-weight: 500;
@@ -164,7 +230,8 @@ button {
 
 .lang-toggle:hover {
   color: var(--text-primary);
-  border-color: rgba(255, 255, 255, 0.22);
+  background: var(--surface-subtle-hover);
+  border-color: var(--glass-border-hover);
 }
 
 .nav-github {
@@ -174,8 +241,8 @@ button {
   height: 32px;
   padding: 0 14px;
   border-radius: 999px;
-  background: #fafafa;
-  color: #09090b;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
   font-size: 0.8rem;
   font-weight: 600;
   transition: opacity 0.18s ease;
@@ -196,8 +263,8 @@ button {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   color: var(--text-secondary);
   font-size: 0.82rem;
   font-weight: 500;
@@ -208,7 +275,7 @@ button {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #e4e4e7;
+  background: var(--text-secondary);
 }
 
 .hero-title {
@@ -231,7 +298,7 @@ button {
 .hero-copy {
   max-width: 720px;
   font-size: 1.03rem;
-  color: #d4d4d8;
+  color: var(--text-body);
   line-height: 1.75;
   margin-bottom: 30px;
 }
@@ -249,15 +316,15 @@ button {
   gap: 8px;
   padding: 11px 20px;
   border-radius: 12px;
-  background: #fafafa;
-  color: #09090b;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
   font-size: 0.9rem;
   font-weight: 600;
   transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
 .btn-primary:hover {
-  opacity: 0.92;
+  opacity: 0.9;
   transform: translateY(-1px);
 }
 
@@ -267,9 +334,9 @@ button {
   gap: 8px;
   padding: 11px 18px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.045);
+  background: var(--surface-subtle);
   backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.11);
+  border: 1px solid var(--surface-border);
   color: var(--text-primary);
   font-size: 0.9rem;
   font-weight: 500;
@@ -277,8 +344,8 @@ button {
 }
 
 .btn-glass:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.24);
+  background: var(--surface-subtle-hover);
+  border-color: var(--glass-border-hover);
   transform: translateY(-1px);
 }
 
@@ -346,8 +413,8 @@ button {
   gap: 6px;
   padding: 4px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
 }
 
 .filter-pill {
@@ -367,9 +434,9 @@ button {
 }
 
 .filter-pill.active {
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--pill-active-bg);
   color: var(--text-primary);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  box-shadow: var(--glass-highlight);
 }
 
 /* Projects Grid */
@@ -405,8 +472,8 @@ button {
   border-radius: 10px;
   display: grid;
   place-items: center;
-  background: rgba(255, 255, 255, 0.055);
-  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   color: var(--text-primary);
 }
 
@@ -416,7 +483,7 @@ button {
   color: var(--text-muted);
   padding: 4px 10px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--surface-border);
 }
 
 .project-name {
@@ -443,9 +510,9 @@ button {
   font-weight: 500;
   padding: 4px 10px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  color: #d4d4d8;
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  color: var(--text-body);
 }
 
 /* Bento Two-Column */
@@ -494,7 +561,7 @@ button {
   padding: 10px 0;
   font-size: 0.91rem;
   color: var(--text-secondary);
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-top: 1px solid var(--divider-line);
 }
 
 .divider-list li svg {
@@ -536,7 +603,7 @@ button {
 .footer {
   padding: 36px 0 56px;
   margin-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--divider-line);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;

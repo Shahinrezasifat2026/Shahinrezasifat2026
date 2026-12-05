@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowUpRight,
   Building2,
@@ -13,11 +13,13 @@ import {
   Github,
   Layers,
   MapPin,
+  Moon,
   Music2,
   Play,
   ShoppingBag,
   Smartphone,
   Stethoscope,
+  Sun,
   TrendingUp,
   Youtube,
 } from 'lucide-react';
@@ -119,6 +121,25 @@ const FILTERS: { id: Category; label: string }[] = [
 export default function HomePage() {
   const [activeFilter, setActiveFilter] = useState<Category>('all');
   const [lang, setLang] = useState<'en' | 'bn'>('en');
+  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
+
+  useEffect(() => {
+    const current = document.documentElement.getAttribute('data-theme');
+    if (current === 'light' || current === 'dark') {
+      setTheme(current);
+    }
+  }, []);
+
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    document.documentElement.setAttribute('data-theme', next);
+    try {
+      localStorage.setItem('theme', next);
+    } catch {
+      // Ignore storage errors
+    }
+  };
 
   const visibleProjects =
     activeFilter === 'all'
@@ -141,6 +162,15 @@ export default function HomePage() {
           </nav>
 
           <div className="nav-actions">
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={toggleTheme}
+              aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+              title={theme === 'dark' ? 'Light theme' : 'Dark theme'}
+            >
+              {theme === 'dark' ? <Sun size={15} strokeWidth={1.7} /> : <Moon size={15} strokeWidth={1.7} />}
+            </button>
             <button
               type="button"
               className="lang-toggle"

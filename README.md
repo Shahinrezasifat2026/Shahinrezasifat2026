@@ -1,7 +1,11 @@
 <div align="center">
 
 <a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/">
-  <img src="./assets/hero-banner.svg" alt="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
+    <img src="./assets/hero-banner.svg" alt="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer" width="100%" />
+  </picture>
 </a>
 
 <br /><br />
@@ -58,7 +62,11 @@
 </table>
 
 <div align="center">
-  <img src="./assets/stats-showcase.svg" alt="Capabilities Overview" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-showcase.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-showcase-light.svg" />
+    <img src="./assets/stats-showcase.svg" alt="Capabilities Overview" width="100%" />
+  </picture>
 </div>
 
 <br />
