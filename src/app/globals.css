@@ -122,6 +122,12 @@ button {
   font-family: inherit;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--text-secondary);
+  outline-offset: 2px;
+}
+
 .mono {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
@@ -169,10 +175,16 @@ button {
   opacity: 1;
 }
 
-.glass-interactive:hover {
-  background: var(--glass-bg-hover);
-  border-color: var(--glass-border-hover);
-  transform: translateY(-3px);
+@media (hover: hover) {
+  .glass-interactive:hover {
+    background: var(--glass-bg-hover);
+    border-color: var(--glass-border-hover);
+    transform: translateY(-3px);
+  }
+}
+
+.glass-interactive:active {
+  transform: scale(0.988);
 }
 
 /* Floating Dock Header */
@@ -959,6 +971,9 @@ button {
 }
 
 @media (max-width: 960px) {
+  body {
+    background-attachment: scroll;
+  }
   .hero-split {
     grid-template-columns: 1fr;
   }
@@ -984,18 +999,127 @@ button {
 }
 
 @media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+  .nav-wrap {
+    top: 10px;
+    padding: 0 12px;
+  }
+  .navbar {
+    height: 54px;
+    padding: 0 10px 0 12px;
+  }
+  .brand {
+    font-size: 0.85rem;
+    gap: 8px;
+  }
+  .brand-mark {
+    width: 26px;
+    height: 26px;
+  }
   .cmd-trigger {
     display: none;
+  }
+  .icon-btn,
+  .lang-toggle,
+  .nav-github {
+    height: 36px;
+  }
+  .hero {
+    padding: 34px 0 24px;
+  }
+  .hero-title {
+    font-size: 2.15rem;
+  }
+  .hero-copy {
+    font-size: 0.96rem;
+  }
+  .hero-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .hero-buttons .btn-primary {
+    grid-column: span 2;
+    justify-content: center;
+    min-height: 46px;
+  }
+  .hero-buttons .btn-glass {
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 12px;
   }
   .metrics-grid,
   .projects-grid,
   .links-grid {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
   .project-card.featured {
     grid-column: span 1;
   }
-  .hero {
-    padding: 40px 0 28px;
+  .section {
+    padding: 32px 0;
+  }
+  .section-title {
+    font-size: 1.45rem;
+  }
+  .filter-bar {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .filter-pill {
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+  .project-card,
+  .panel-card,
+  .identity-card {
+    padding: 20px;
+  }
+  .identity-top,
+  .identity-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .identity-val {
+    text-align: left;
+  }
+  .link-tile {
+    min-height: 50px;
+  }
+  .modal-backdrop {
+    align-items: flex-end;
+    padding: 10px;
+  }
+  .modal-panel {
+    padding: 22px;
+    max-height: 86dvh;
+    overflow-y: auto;
+    border-radius: 22px;
+  }
+  .footer {
+    padding: 28px 0 40px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav-github span {
+    display: none;
+  }
+  .nav-github {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
   }
 }
