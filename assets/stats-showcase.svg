@@ -1,38 +1,38 @@
-<svg width="1200" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience and Capabilities Overview">
+<svg width="1200" height="168" viewBox="0 0 1200 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Capabilities">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="glassSurface" x1="0" y1="0" x2="0" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.018"/>
     </linearGradient>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="186" rx="18" fill="url(#cardBg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="166" rx="18" fill="#09090B" stroke="#27272A" stroke-width="1.5"/>
 
   <!-- Card 1 -->
-  <rect x="24" y="22" width="272" height="146" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="44" y="54" fill="#38BDF8" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">BACKEND &amp; SAAS</text>
-  <text x="44" y="90" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">Laravel &amp; PHP</text>
-  <text x="44" y="118" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Multi-tenant SaaS, Web Design,</text>
-  <text x="44" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Business Management Systems</text>
+  <rect x="20" y="18" width="278" height="132" rx="14" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="40" y="48" fill="#71717A" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">BACKEND &amp; SAAS</text>
+  <text x="40" y="80" fill="#FAFAFA" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">Laravel &amp; PHP</text>
+  <text x="40" y="108" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Web Applications, Multi-Tenant</text>
+  <text x="40" y="128" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">SaaS &amp; Business Tools</text>
 
   <!-- Card 2 -->
-  <rect x="316" y="22" width="272" height="146" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="336" y="54" fill="#60A5FA" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">MOBILE APPS</text>
-  <text x="336" y="90" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">Flutter &amp; Dart</text>
-  <text x="336" y="118" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Cross-platform Mobile UI,</text>
-  <text x="336" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Product UX &amp; Workflow Speed</text>
+  <rect x="314" y="18" width="278" height="132" rx="14" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="334" y="48" fill="#71717A" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">MOBILE ENGINEERING</text>
+  <text x="334" y="80" fill="#FAFAFA" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">Flutter &amp; Dart</text>
+  <text x="334" y="108" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Cross-Platform Mobile Apps</text>
+  <text x="334" y="128" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">&amp; Practical Product UX</text>
 
   <!-- Card 3 -->
-  <rect x="608" y="22" width="272" height="146" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="628" y="54" fill="#A78BFA" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">AI &amp; DEV WORKFLOW</text>
-  <text x="628" y="90" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">Cursor AI &amp; Git</text>
-  <text x="628" y="118" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">AI-assisted Engineering,</text>
-  <text x="628" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Vibe Coding &amp; Rapid Shipping</text>
+  <rect x="608" y="18" width="278" height="132" rx="14" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="628" y="48" fill="#71717A" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">AI &amp; DEV WORKFLOW</text>
+  <text x="628" y="80" fill="#FAFAFA" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">Cursor AI &amp; Git</text>
+  <text x="628" y="108" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Vibe Coding, System Design</text>
+  <text x="628" y="128" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">&amp; Rapid Execution</text>
 
   <!-- Card 4 -->
-  <rect x="900" y="22" width="276" height="146" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="920" y="54" fill="#34D399" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">12+ YEARS MEDIA</text>
-  <text x="920" y="90" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800">Creative Studio</text>
-  <text x="920" y="118" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">DaVinci Resolve, After Effects,</text>
-  <text x="920" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">Cubase, Direction &amp; Sound</text>
+  <rect x="902" y="18" width="278" height="132" rx="14" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+  <text x="922" y="48" fill="#71717A" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">CREATIVE STUDIO</text>
+  <text x="922" y="80" fill="#FAFAFA" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">12+ Years Media</text>
+  <text x="922" y="108" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">DaVinci Resolve, After Effects,</text>
+  <text x="922" y="128" fill="#A1A1AA" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Cubase &amp; Direction</text>
 </svg>
