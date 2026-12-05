@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahin Reza Sifat (শাহিন রেজা সিফাত) — Laravel & Flutter Developer | Creative Producer</title>
+  <meta name="description" content="Official portfolio of Shahin Reza Sifat (শাহিন রেজা সিফাত) from Gazipur, Bangladesh. Laravel & Flutter developer building SaaS & business tools (PharmaPath, Tally Book, ProfitPal, E-commerce SaaS) with 12+ years in creative production." />
+  <meta name="keywords" content="Shahin Reza Sifat, শাহিন রেজা সিফাত, Laravel Developer Bangladesh, Flutter Developer, Cursor AI, PharmaPath, Tally Book, ProfitPal, MM-DHMS, E-commerce SaaS, Sifat's Play, Motionwork Production House, Gazipur" />
+  <meta name="author" content="Shahin Reza Sifat" />
+  <meta property="og:title" content="Shahin Reza Sifat — Laravel & Flutter Developer | Creative Producer" />
+  <meta property="og:description" content="Building web applications, Flutter mobile apps, and business SaaS tools with 12+ years of creative production experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shahin Reza Sifat",
+    "alternateName": "শাহিন রেজা সিফাত",
+    "jobTitle": "Laravel & Flutter Developer, SaaS Builder & Creative Producer",
+    "description": "Builds web applications, mobile apps, and business management tools using Laravel, Flutter, and Cursor AI, alongside 12+ years in creative production and visual storytelling.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gazipur",
+      "addressCountry": "Bangladesh"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Motionwork Production House"
+    },
+    "sameAs": [
+      "https://github.com/Shahinrezasifat2026",
+      "https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq",
+      "https://music.apple.com/artist/shahin-reza-sifat/1707159506",
+      "https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w",
+      "https://audiomack.com/shahin-reza-sifat"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-elev: #0f172a;
+      --card: rgba(15, 23, 42, 0.78);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-hover: rgba(56, 189, 248, 0.45);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --indigo: #818cf8;
+      --emerald: #34d399;
+      --rose: #fb7185;
+      --radius: 16px;
+      --maxw: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 480px at 85% -5%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(800px 420px at 10% 15%, rgba(129, 140, 248, 0.14), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--emerald));
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.7);
+    }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--cyan);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+    .nav-cta:hover {
+      background: rgba(56, 189, 248, 0.24);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 54px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    .pill .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+    .hero h1 span {
+      background: linear-gradient(95deg, var(--cyan), var(--indigo), var(--emerald));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .bn-name {
+      display: block;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 6px;
+      letter-spacing: 0;
+    }
+    .hero-desc {
+      max-width: 780px;
+      color: #cbd5e1;
+      font-size: 1.08rem;
+      margin: 18px 0 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      transition: 0.2s ease;
+    }
+    .btn:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .stat-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin: 4px 0;
+    }
+    .stat-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .section-title {
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      cursor: pointer;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    /* Project Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.2s ease;
+    }
+    .project-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+    }
+    .project-card.hidden { display: none; }
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .project-cat {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--emerald);
+    }
+    .project-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+    }
+
+    /* Two Column Stack & Creative */
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .panel h3 {
+      font-size: 1.22rem;
+      margin-bottom: 14px;
+    }
+    .stack-group {
+      margin-bottom: 14px;
+    }
+    .stack-group strong {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+    .list-clean {
+      list-style: none;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+    }
+    .list-clean li {
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.14);
+    }
+    .list-clean li:last-child { border-bottom: none; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .social-row a:hover { color: var(--cyan); }
+
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      .hero { padding: 48px 0 32px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Shahin Reza Sifat</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#creative">Creative Studio</a>
+        <a href="#connect">Connect</a>
+      </nav>
+      <a href="https://github.com/Shahinrezasifat2026" class="nav-cta" target="_blank" rel="noopener">GitHub Profile →</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="pill">
+        <span class="pulse"></span>
+        <span>Gazipur, Bangladesh • Laravel, Flutter &amp; SaaS Builder</span>
+      </div>
+      <h1>
+        Hi there, I'm <span>Shahin Reza Sifat</span> 👋
+        <span class="bn-name">শাহিন রেজা সিফাত — সফটওয়্যার ডেভেলপার ও ক্রিয়েটিভ প্রোডিউসার</span>
+      </h1>
+      <p class="hero-desc">
+        I build web applications, mobile apps, and business management tools using <strong>Laravel</strong>, <strong>Flutter</strong>, and modern AI-assisted workflows (<strong>Cursor AI</strong>). Alongside software development, I bring <strong>12+ years</strong> of hands-on experience in creative production, visual storytelling, and entrepreneurial operations—giving me a practical eye for product UX, workflow speed, and real-world business needs.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Featured Projects</a>
+        <a href="https://github.com/Shahinrezasifat2026/Shahinrezasifat2026" class="btn" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq" class="btn" target="_blank" rel="noopener">Spotify Artist</a>
+        <a href="https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w" class="btn" target="_blank" rel="noopener">YouTube Channel</a>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Backend &amp; SaaS</div>
+          <div class="stat-value">Laravel &amp; PHP</div>
+          <div class="stat-sub">Multi-tenant SaaS, web design &amp; business tools</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Mobile Engineering</div>
+          <div class="stat-value">Flutter &amp; Dart</div>
+          <div class="stat-sub">Fast, clean cross-platform product experiences</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">AI Dev Workflow</div>
+          <div class="stat-value">Cursor AI</div>
+          <div class="stat-sub">Vibe coding, system design &amp; Git workflows</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Creative Craft</div>
+          <div class="stat-value">12+ Years</div>
+          <div class="stat-sub">DaVinci Resolve, After Effects, Cubase &amp; direction</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🚀 Active &amp; Featured Projects</h2>
+          <p class="section-sub">Domain-focused Laravel, Flutter, and SaaS applications built for real operations.</p>
+        </div>
+        <div class="filters" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all">All (7)</button>
+          <button class="filter-btn" data-filter="saas">Business &amp; SaaS</button>
+          <button class="filter-btn" data-filter="operations">Healthcare &amp; Ops</button>
+          <button class="filter-btn" data-filter="media">Property &amp; Media</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="operations">
+          <div>
+            <div class="project-top"><span class="project-cat">Healthcare</span></div>
+            <h3>💊 PharmaPath</h3>
+            <p>Pharmacy &amp; healthcare workflow and management solution built for operational clarity and speed.</p>
+          </div>
+          <div class="tags"><span class="tag">Laravel</span><span class="tag">Healthcare</span><span class="tag">Workflow</span></div>
+        </article>
+
+        <article class="project-card" data-category="saas">
+          <div>
+            <div class="project-top"><span class="project-cat">Accounting</span></div>
+            <h3>📒 Tally Book</h3>
+            <p>Practical accounting and ledger tracking tool crafted for everyday business bookkeeping.</p>
+          </div>
+          <div class="tags"><span class="tag">Ledger</span><span class="tag">Business Tool</span><span class="tag">UX</span></div>
+        </article>
+
+        <article class="project-card" data-category="saas">
+          <div>
+            <div class="project-top"><span class="project-cat">Finance</span></div>
+            <h3>📈 ProfitPal</h3>
+            <p>Profit and financial tracking application helping entrepreneurs track margins and performance.</p>
+          </div>
+          <div class="tags"><span class="tag">Finance</span><span class="tag">Tracking</span><span class="tag">SaaS</span></div>
+        </article>
+
+        <article class="project-card" data-category="operations">
+          <div>
+            <div class="project-top"><span class="project-cat">Management</span></div>
+            <h3>🏥 MM-DHMS</h3>
+            <p>Digital management system project focused on structured records and dependable workflows.</p>
+          </div>
+          <div class="tags"><span class="tag">System Design</span><span class="tag">Laravel</span><span class="tag">Digital Ops</span></div>
+        </article>
+
+        <article class="project-card" data-category="media">
+          <div>
+            <div class="project-top"><span class="project-cat">Real Estate</span></div>
+            <h3>🏢 Real Estate App</h3>
+            <p>Property listing and management application with intuitive discovery and client workflows.</p>
+          </div>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Mobile App</span><span class="tag">Property</span></div>
+        </article>
+
+        <article class="project-card" data-category="saas">
+          <div>
+            <div class="project-top"><span class="project-cat">Commerce</span></div>
+            <h3>🛒 E-commerce SaaS</h3>
+            <p>Multi-tenant and scalable commerce platform concept &amp; build for modern online storefronts.</p>
+          </div>
+          <div class="tags"><span class="tag">Multi-Tenant</span><span class="tag">SaaS Architecture</span><span class="tag">Laravel</span></div>
+        </article>
+
+        <article class="project-card" data-category="media">
+          <div>
+            <div class="project-top"><span class="project-cat">Media &amp; Interactive</span></div>
+            <h3>🎬 Sifat's Play</h3>
+            <p>Media and interactive application project uniting product engineering with creative storytelling.</p>
+          </div>
+          <div class="tags"><span class="tag">Media</span><span class="tag">Flutter</span><span class="tag">Interactive</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🛠️ Tech Stack &amp; Creative Studio</h2>
+          <p class="section-sub">Combining modern full-stack software development with 12+ years of audio-visual production.</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Engineering &amp; Current Focus</h3>
+          <div class="stack-group">
+            <strong>Backend &amp; Web</strong>
+            <div class="tags">
+              <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">Web Design</span><span class="tag">SaaS Architecture</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <strong>Mobile</strong>
+            <div class="tags">
+              <span class="tag">Flutter</span><span class="tag">Dart</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <strong>AI &amp; Dev Workflow</strong>
+            <div class="tags">
+              <span class="tag">Cursor AI</span><span class="tag">Vibe Coding</span><span class="tag">Git / GitHub</span>
+            </div>
+          </div>
+          <ul class="list-clean" style="margin-top: 14px;">
+            <li>Building clean, reliable Laravel and Flutter apps for business operations.</li>
+            <li>Advancing PharmaPath, Tally Book, ProfitPal, and E-commerce SaaS.</li>
+            <li>Applying structured problem-solving &amp; system design to product milestones.</li>
+          </ul>
+        </div>
+
+        <div class="panel" id="creative">
+          <h3>Creative &amp; Media Background (Motionwork Production House)</h3>
+          <div class="stack-group">
+            <strong>Production &amp; Post-Production Tools</strong>
+            <div class="tags">
+              <span class="tag">DaVinci Resolve</span><span class="tag">After Effects</span><span class="tag">Cubase</span><span class="tag">Color Grading</span><span class="tag">Motion Graphics</span><span class="tag">Sound Design</span>
+            </div>
+          </div>
+          <ul class="list-clean" style="margin-top: 14px;">
+            <li><strong>Video Direction:</strong> নাইওরের পালকি (2025), মাঝে মাঝে মাঝ রাতে (2026)</li>
+            <li><strong>Audio &amp; Recitation Releases:</strong> Durjog (2025), Surah Al-Waqiah (EP), Surah Ar-Rahman (EP), Surah Hashr (EP), Surah Al Ankabut, Surah An-Naba, Surah Al-Mulk</li>
+            <li><strong>Streaming Platforms:</strong> Spotify, Apple Music, YouTube Music &amp; Audiomack</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer id="connect">
+      <div class="footer-inner">
+        <div>
+          <strong>Shahin Reza Sifat (শাহিন রেজা সিফাত)</strong> · Based in Gazipur, Bangladesh
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/Shahinrezasifat2026" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq" target="_blank" rel="noopener">Spotify</a>
+          <a href="https://music.apple.com/artist/shahin-reza-sifat/1707159506" target="_blank" rel="noopener">Apple Music</a>
+          <a href="https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://audiomack.com/shahin-reza-sifat" target="_blank" rel="noopener">Audiomack</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
