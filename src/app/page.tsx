@@ -220,8 +220,8 @@ const NAV_ITEMS: { id: SectionId; href: string; labelEn: string; labelBn: string
   { id: 'top', href: '#top', labelEn: 'Overview', labelBn: 'পরিচিতি' },
   { id: 'experience', href: '#experience', labelEn: 'Experience', labelBn: 'অভিজ্ঞতা' },
   { id: 'projects', href: '#projects', labelEn: 'Projects', labelBn: 'প্রজেক্ট' },
-  { id: 'capabilities', href: '#capabilities', labelEn: 'Stack & AI', labelBn: 'টেক ও AI' },
-  { id: 'studio', href: '#studio', labelEn: 'Studio & Gear', labelBn: 'স্টুডিও ও গিয়ার' },
+  { id: 'capabilities', href: '#capabilities', labelEn: 'Stack', labelBn: 'টেক' },
+  { id: 'studio', href: '#studio', labelEn: 'Studio', labelBn: 'স্টুডিও' },
 ];
 
 export default function HomePage() {
