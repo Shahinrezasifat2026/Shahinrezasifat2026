@@ -1,0 +1,152 @@
+<svg width="1200" height="370" viewBox="0 0 1200 370" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SM Shahin Reza Sifat — Creative Director, Full-Stack &amp; Flutter Developer, Audio/Video Producer">
+  <defs>
+    <linearGradient id="bgDark3" x1="0" y1="0" x2="1200" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(420 240)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSky3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 270) rotate(-15) scale(440 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine3" x1="56" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="cardGlass3" x1="752" y1="38" x2="1148" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="waveGrad3" x1="776" y1="0" x2="1124" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="dotGrid3" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="368" rx="24" fill="url(#bgDark3)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="368" rx="24" fill="url(#dotGrid3)"/>
+  <rect x="1" y="1" width="1198" height="368" rx="24" fill="url(#glowEmerald3)"/>
+  <rect x="1" y="1" width="1198" height="368" rx="24" fill="url(#glowSky3)"/>
+  <line x1="80" y1="1.5" x2="1120" y2="1.5" stroke="url(#accentLine3)" stroke-width="1.5" stroke-opacity="0.55"/>
+
+  <!-- Status Pill -->
+  <rect x="56" y="38" width="386" height="32" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="76" cy="54" r="4.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="90" y="58.5" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="500">
+    Gazipur &amp; Dhaka, BD  ·  Founder &amp; CEO @ Motion Work
+  </text>
+
+  <!-- Main Name & Bengali Name -->
+  <text x="56" y="122" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="-1">
+    SM Shahin Reza Sifat
+  </text>
+  <text x="56" y="156" fill="#94A3B8" font-family="'Segoe UI', 'Noto Sans Bengali', Roboto, Arial, sans-serif" font-size="18" font-weight="500">
+    এস এম শাহীন রেজা সিফাত (সিফাত)  ·  12+ Years Experience
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="174" width="460" height="2" rx="1" fill="url(#accentLine3)"/>
+
+  <!-- Role Subtitle & Credentials -->
+  <text x="56" y="206" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="16.5" font-weight="600">
+    Creative Director  ·  Full-Stack &amp; Flutter Dev  ·  Audio/Video Producer
+  </text>
+  <text x="56" y="234" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13.5" font-weight="400">
+    Motion Work CEO · Creative Director @ Guardian Media · Ex-Sr. Editor @ GTV · LL.B. (2019)
+  </text>
+
+  <!-- 4 Bottom Pills -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="56" y="268" width="166" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <path d="M74 283L70 287L74 291M82 283L86 287L82 291M79 281L77 293" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="95" y="291.5" fill="#E2E8F0">Laravel · Flutter · C++</text>
+
+    <rect x="232" y="268" width="174" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <polygon points="248,281 259,287 248,293" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="268" y="291.5" fill="#E2E8F0">DaVinci · Cubase · AE</text>
+
+    <rect x="416" y="268" width="168" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <path d="M434 280L436.5 285L441.5 287.5L436.5 290L434 295L431.5 290L426.5 287.5L431.5 285L434 280Z" stroke="#A78BFA" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="450" y="291.5" fill="#E2E8F0">Cursor · Antigravity</text>
+
+    <rect x="594" y="268" width="132" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="613" cy="287" r="5.5" stroke="#38BDF8" stroke-width="1.5"/>
+    <path d="M613 284V287L615.5 288.5" stroke="#38BDF8" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="626" y="291.5" fill="#E2E8F0">12+ Yrs Pro</text>
+  </g>
+
+  <!-- Right Column: Studio + Dev Identity Card -->
+  <rect x="752" y="38" width="396" height="294" rx="18" fill="url(#cardGlass3)" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="752" y="38" width="396" height="40" rx="18" fill="#0F172A" fill-opacity="0.75"/>
+  <rect x="752" y="62" width="396" height="16" fill="#0F172A" fill-opacity="0.75"/>
+  <line x1="752" y1="78" x2="1148" y2="78" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="776" cy="58" r="5" fill="#F43F5E"/>
+  <circle cx="792" cy="58" r="5" fill="#F59E0B"/>
+  <circle cx="808" cy="58" r="5" fill="#10B981"/>
+  <text x="828" y="62" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="500">
+    sifat.profile.ts
+  </text>
+  <rect x="1084" y="47" width="48" height="22" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="1108" y="62" text-anchor="middle" fill="#34D399" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">
+    SIFAT
+  </text>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="12">
+    <text x="774" y="108" fill="#7DD3FC">const</text>
+    <text x="816" y="108" fill="#F8FAFC">sifat</text>
+    <text x="860" y="108" fill="#64748B">=</text>
+    <text x="874" y="108" fill="#F8FAFC">{</text>
+
+    <text x="790" y="134" fill="#94A3B8">studio:</text>
+    <text x="846" y="134" fill="#FDE68A">"Motion Work (CEO · Dir.)",</text>
+
+    <text x="790" y="158" fill="#94A3B8">dev:</text>
+    <text x="832" y="158" fill="#34D399">["Laravel", "Flutter", "JUCE"],</text>
+
+    <text x="790" y="182" fill="#94A3B8">media:</text>
+    <text x="840" y="182" fill="#C4B5FD">["DaVinci", "AE", "Cubase 15"],</text>
+
+    <text x="790" y="206" fill="#94A3B8">ai:</text>
+    <text x="826" y="206" fill="#BAE6FD">["Cursor", "Antigravity", "Claude"],</text>
+
+    <text x="790" y="230" fill="#94A3B8">gear:</text>
+    <text x="836" y="230" fill="#FDA4AF">"Sony A7 IV · DJI Mavic Air 2"</text>
+
+    <text x="774" y="254" fill="#F8FAFC">};</text>
+  </g>
+
+  <rect x="774" y="270" width="352" height="44" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="790" y="296" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">
+    CODE × CINEMA × SOUND
+  </text>
+  <g fill="url(#waveGrad3)">
+    <rect x="974" y="287" width="4" height="10" rx="2" opacity="0.7"/>
+    <rect x="982" y="281" width="4" height="22" rx="2" opacity="0.85"/>
+    <rect x="990" y="285" width="4" height="14" rx="2" opacity="0.75"/>
+    <rect x="998" y="278" width="4" height="28" rx="2"/>
+    <rect x="1006" y="283" width="4" height="18" rx="2" opacity="0.9"/>
+    <rect x="1014" y="280" width="4" height="24" rx="2"/>
+    <rect x="1022" y="286" width="4" height="12" rx="2" opacity="0.8"/>
+    <rect x="1030" y="279" width="4" height="26" rx="2"/>
+    <rect x="1038" y="284" width="4" height="16" rx="2" opacity="0.85"/>
+    <rect x="1046" y="281" width="4" height="22" rx="2" opacity="0.95"/>
+    <rect x="1054" y="286" width="4" height="12" rx="2" opacity="0.75"/>
+    <rect x="1062" y="282" width="4" height="20" rx="2" opacity="0.9"/>
+    <rect x="1070" y="288" width="4" height="8" rx="2" opacity="0.65"/>
+    <rect x="1078" y="283" width="4" height="18" rx="2" opacity="0.85"/>
+    <rect x="1086" y="287" width="4" height="10" rx="2" opacity="0.7"/>
+    <rect x="1094" y="282" width="4" height="20" rx="2" opacity="0.85"/>
+    <rect x="1102" y="286" width="4" height="12" rx="2" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg width="1200" height="204" viewBox="0 0 1200 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Capabilities">
+  <rect x="1" y="1" width="1198" height="202" rx="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <rect x="20" y="20" width="275" height="164" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="20" y="20" width="275" height="3" rx="1.5" fill="#059669"/>
+  <rect x="40" y="38" width="34" height="34" rx="9" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <path d="M51 50L57 46L63 50V60L57 64L51 60V50Z" stroke="#059669" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="86" y="52" fill="#64748B" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">FULL-STACK &amp; WEB</text>
+  <text x="86" y="69" fill="#059669" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">E-Commerce &amp; SaaS</text>
+  <text x="40" y="102" fill="#0F172A" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Laravel · PHP · Electron</text>
+  <text x="40" y="128" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Multi-tenant Echom, POS,</text>
+  <text x="40" y="147" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">MySQL, Tailwind &amp; ISP portals</text>
+
+  <rect x="315" y="20" width="275" height="164" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="315" y="20" width="275" height="3" rx="1.5" fill="#0284C7"/>
+  <rect x="335" y="38" width="34" height="34" rx="9" fill="#F0F9FF" stroke="#BAE6FD"/>
+  <rect x="346" y="45" width="12" height="20" rx="2.5" stroke="#0284C7" stroke-width="1.5"/>
+  <line x1="350" y1="61" x2="354" y2="61" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="381" y="52" fill="#64748B" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">APPS &amp; PLUGINS</text>
+  <text x="381" y="69" fill="#0284C7" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Offline-First &amp; DSP</text>
+  <text x="335" y="102" fill="#0F172A" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Flutter · PyQt5 · JUCE</text>
+  <text x="335" y="128" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">SQLite mobile apps, Python GUI</text>
+  <text x="335" y="147" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">&amp; C++ VST3 audio plugins</text>
+
+  <rect x="610" y="20" width="275" height="164" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="610" y="20" width="275" height="3" rx="1.5" fill="#6366F1"/>
+  <rect x="630" y="38" width="34" height="34" rx="9" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <path d="M647 46L650 52L656 55L650 58L647 64L644 58L638 55L644 52L647 46Z" stroke="#6366F1" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="676" y="52" fill="#64748B" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">AI-FIRST WORKFLOW</text>
+  <text x="676" y="69" fill="#6366F1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Agentic &amp; Gen-AI</text>
+  <text x="630" y="102" fill="#0F172A" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Antigravity · Cursor</text>
+  <text x="630" y="128" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Windsurf, Claude Code, Codex,</text>
+  <text x="630" y="147" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Suno, ElevenLabs &amp; Higgsfield</text>
+
+  <rect x="905" y="20" width="275" height="164" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="905" y="20" width="275" height="3" rx="1.5" fill="#D97706"/>
+  <rect x="925" y="38" width="34" height="34" rx="9" fill="#FFFBEB" stroke="#FDE68A"/>
+  <polygon points="938,49 950,55 938,61" stroke="#D97706" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="971" y="52" fill="#64748B" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">CREATIVE STUDIO</text>
+  <text x="971" y="69" fill="#D97706" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Motion Work &amp; GTV</text>
+  <text x="925" y="102" fill="#0F172A" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">12+ Yrs Production</text>
+  <text x="925" y="128" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">DaVinci Studio, AE, Cubase 15,</text>
+  <text x="925" y="147" fill="#475569" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Studio One 7 &amp; Sony Cinema</text>
+</svg>
