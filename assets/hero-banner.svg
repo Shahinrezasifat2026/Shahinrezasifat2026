@@ -1,97 +1,160 @@
-<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer">
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer">
   <defs>
-    <linearGradient id="canvasBg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="100%" stop-color="#111114"/>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="55%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#090D16"/>
     </linearGradient>
-    <radialGradient id="topSheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 -20) rotate(90) scale(230 620)">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(420 240)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="glassCard" x1="0" y1="0" x2="0" y2="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+    <radialGradient id="glowSky" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 260) rotate(-15) scale(440 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="56" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.2"/>
     </linearGradient>
-    <linearGradient id="hairlineTop" x1="48" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+    <linearGradient id="cardGlass" x1="772" y1="44" x2="1144" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
     </linearGradient>
+    <linearGradient id="waveGrad" x1="796" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.12"/>
+    </pattern>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect x="1" y="1" width="1198" height="328" rx="22" fill="url(#canvasBg)" stroke="#27272A" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1198" height="328" rx="22" fill="url(#topSheen)"/>
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#bgDark)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#glowEmerald)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#glowSky)"/>
 
-  <!-- Subtle Architectural Grid -->
-  <g opacity="0.035" stroke="#FFFFFF" stroke-width="1">
-    <line x1="200" y1="0" x2="200" y2="330"/>
-    <line x1="400" y1="0" x2="400" y2="330"/>
-    <line x1="600" y1="0" x2="600" y2="330"/>
-    <line x1="800" y1="0" x2="800" y2="330"/>
-    <line x1="1000" y1="0" x2="1000" y2="330"/>
-    <line x1="0" y1="110" x2="1200" y2="110"/>
-    <line x1="0" y1="220" x2="1200" y2="220"/>
-  </g>
+  <!-- Top Hairline Highlight -->
+  <line x1="80" y1="1.5" x2="1120" y2="1.5" stroke="url(#accentLine)" stroke-width="1.5" stroke-opacity="0.5"/>
 
-  <!-- Inner Frosted Glass Panel -->
-  <rect x="28" y="26" width="1144" height="278" rx="18" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-  <line x1="64" y1="26.5" x2="1136" y2="26.5" stroke="url(#hairlineTop)" stroke-width="1"/>
-
-  <!-- Location Pill -->
-  <rect x="64" y="56" width="212" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-  <!-- Pin SVG Icon -->
-  <path d="M84 74.5C84 74.5 88.5 70.6 88.5 67.5C88.5 65.0 86.5 63 84 63C81.5 63 79.5 65.0 79.5 67.5C79.5 70.6 84 74.5 84 74.5Z" stroke="#A1A1AA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="84" cy="67.5" r="1.4" fill="#A1A1AA"/>
-  <text x="98" y="75.5" fill="#D4D4D8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.4">
-    Gazipur, Bangladesh
+  <!-- Left Content Column -->
+  <!-- Status Pill -->
+  <rect x="56" y="44" width="292" height="32" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="76" cy="60" r="4.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="90" y="64.5" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="500">
+    Gazipur, Bangladesh  ·  Open to Build
   </text>
 
-  <!-- Top Right Minimal Mark -->
-  <rect x="1084" y="54" width="52" height="32" rx="10" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="1110" y="75" text-anchor="middle" fill="#FAFAFA" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">
+  <!-- Name + Bengali Name -->
+  <text x="56" y="130" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">
+    Shahin Reza Sifat
+  </text>
+  <text x="56" y="164" fill="#94A3B8" font-family="'Segoe UI', 'Noto Sans Bengali', Roboto, Arial, sans-serif" font-size="18" font-weight="500">
+    শাহিন রেজা সিফাত  ·  Motionwork Production House
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="182" width="440" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- Subtitle & Tagline -->
+  <text x="56" y="214" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17" font-weight="600">
+    Laravel &amp; Flutter Developer  ·  SaaS Builder  ·  Creative Producer
+  </text>
+  <text x="56" y="242" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13.5" font-weight="400">
+    Building high-speed business apps &amp; SaaS platforms with 12+ years of media craft.
+  </text>
+
+  <!-- 4 Highlight Pills -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <!-- Pill 1 -->
+    <rect x="56" y="274" width="160" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <path d="M74 289L70 293L74 297M82 289L86 293L82 297M79 287L77 299" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="96" y="297.5" fill="#E2E8F0">Laravel &amp; Flutter</text>
+
+    <!-- Pill 2 -->
+    <rect x="228" y="274" width="160" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="244" y="287" width="12" height="12" rx="3" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="244" y1="292" x2="256" y2="292" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="266" y="297.5" fill="#E2E8F0">7 Active Products</text>
+
+    <!-- Pill 3 -->
+    <rect x="400" y="274" width="156" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="420" cy="293" r="6" stroke="#F59E0B" stroke-width="1.5"/>
+    <path d="M420 290V293L422.5 294.5" stroke="#F59E0B" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="434" y="297.5" fill="#E2E8F0">12+ Yrs Media</text>
+
+    <!-- Pill 4 -->
+    <rect x="568" y="274" width="152" height="38" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <path d="M586 286L588.5 291L593.5 293.5L588.5 296L586 301L583.5 296L578.5 293.5L583.5 291L586 286Z" stroke="#A78BFA" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="602" y="297.5" fill="#E2E8F0">AI-First Dev</text>
+  </g>
+
+  <!-- Right Column: Studio + Dev Identity Card -->
+  <rect x="768" y="44" width="376" height="272" rx="18" fill="url(#cardGlass)" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
+
+  <!-- Card Header -->
+  <rect x="768" y="44" width="376" height="40" rx="18" fill="#0F172A" fill-opacity="0.7"/>
+  <rect x="768" y="68" width="376" height="16" fill="#0F172A" fill-opacity="0.7"/>
+  <line x1="768" y1="84" x2="1144" y2="84" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="792" cy="64" r="5" fill="#F43F5E"/>
+  <circle cx="808" cy="64" r="5" fill="#F59E0B"/>
+  <circle cx="824" cy="64" r="5" fill="#10B981"/>
+  <text x="844" y="68" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="500">
+    shahin.profile.ts
+  </text>
+  <rect x="1090" y="53" width="38" height="22" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="1109" y="68" text-anchor="middle" fill="#34D399" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">
     SR
   </text>
 
-  <!-- Main Heading -->
-  <text x="64" y="142" fill="#FAFAFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">
-    Shahin Reza Sifat
+  <!-- Code-style Profile Rows -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5">
+    <text x="792" y="116" fill="#7DD3FC">const</text>
+    <text x="836" y="116" fill="#F8FAFC">builder</text>
+    <text x="896" y="116" fill="#64748B">=</text>
+    <text x="910" y="116" fill="#F8FAFC">{</text>
+
+    <text x="808" y="142" fill="#94A3B8">core:</text>
+    <text x="858" y="142" fill="#34D399">["Laravel", "Flutter", "Next.js"],</text>
+
+    <text x="808" y="166" fill="#94A3B8">apps:</text>
+    <text x="858" y="166" fill="#FDE68A">"PharmaPath, Tally, ProfitPal",</text>
+
+    <text x="808" y="190" fill="#94A3B8">studio:</text>
+    <text x="866" y="190" fill="#C4B5FD">"Motionwork (12+ yrs)",</text>
+
+    <text x="808" y="214" fill="#94A3B8">tools:</text>
+    <text x="860" y="214" fill="#BAE6FD">"DaVinci, AE, Cubase, AI"</text>
+
+    <text x="792" y="238" fill="#F8FAFC">};</text>
+  </g>
+
+  <!-- Bottom Creative Audio Waveform Strip inside Card -->
+  <rect x="792" y="254" width="328" height="44" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="808" y="280" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">
+    CODE × CINEMA × SOUND
   </text>
-  <text x="468" y="140" fill="#71717A" font-family="'Segoe UI', 'Noto Sans Bengali', Roboto, Arial, sans-serif" font-size="22" font-weight="500">
-    শাহিন রেজা সিফাত
-  </text>
-
-  <!-- Subtitle -->
-  <text x="64" y="180" fill="#D4D4D8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="-0.2">
-    Laravel &amp; Flutter Developer  ·  SaaS Builder  ·  Creative Producer
-  </text>
-  <text x="64" y="210" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14.5" font-weight="400">
-    Building web applications, mobile apps, and business management tools alongside 12+ years in creative production.
-  </text>
-
-  <!-- Bottom Minimal Glass Pills (Monochrome Vector Icons) -->
-  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13" font-weight="500">
-    <!-- Pill 1 -->
-    <rect x="64" y="238" width="168" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-    <path d="M84 252L80 256L84 260M92 252L96 256L92 260M89 250L87 262" stroke="#E4E4E7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="106" y="260.5" fill="#E4E4E7">Laravel &amp; Flutter</text>
-
-    <!-- Pill 2 -->
-    <rect x="244" y="238" width="174" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-    <rect x="260" y="250" width="12" height="12" rx="2.5" stroke="#E4E4E7" stroke-width="1.4"/>
-    <line x1="260" y1="255" x2="272" y2="255" stroke="#E4E4E7" stroke-width="1.2"/>
-    <text x="282" y="260.5" fill="#E4E4E7">7 Active SaaS Apps</text>
-
-    <!-- Pill 3 -->
-    <rect x="430" y="238" width="184" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-    <circle cx="452" cy="256" r="5.5" stroke="#E4E4E7" stroke-width="1.4"/>
-    <path d="M452 253V256L454 257.5" stroke="#E4E4E7" stroke-width="1.3" stroke-linecap="round"/>
-    <text x="466" y="260.5" fill="#E4E4E7">12+ Yrs Production</text>
-
-    <!-- Pill 4 -->
-    <rect x="626" y="238" width="182" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-    <rect x="642" y="250" width="12" height="12" rx="2.5" stroke="#E4E4E7" stroke-width="1.4"/>
-    <circle cx="648" cy="256" r="2" fill="#E4E4E7"/>
-    <text x="664" y="260.5" fill="#E4E4E7">Cursor AI Workflow</text>
+  <g fill="url(#waveGrad)">
+    <rect x="980" y="271" width="4" height="10" rx="2" opacity="0.7"/>
+    <rect x="988" y="265" width="4" height="22" rx="2" opacity="0.85"/>
+    <rect x="996" y="269" width="4" height="14" rx="2" opacity="0.75"/>
+    <rect x="1004" y="262" width="4" height="28" rx="2"/>
+    <rect x="1012" y="267" width="4" height="18" rx="2" opacity="0.9"/>
+    <rect x="1020" y="264" width="4" height="24" rx="2"/>
+    <rect x="1028" y="270" width="4" height="12" rx="2" opacity="0.8"/>
+    <rect x="1036" y="263" width="4" height="26" rx="2"/>
+    <rect x="1044" y="268" width="4" height="16" rx="2" opacity="0.85"/>
+    <rect x="1052" y="265" width="4" height="22" rx="2" opacity="0.95"/>
+    <rect x="1060" y="270" width="4" height="12" rx="2" opacity="0.75"/>
+    <rect x="1068" y="266" width="4" height="20" rx="2" opacity="0.9"/>
+    <rect x="1076" y="272" width="4" height="8" rx="2" opacity="0.65"/>
+    <rect x="1084" y="267" width="4" height="18" rx="2" opacity="0.85"/>
+    <rect x="1092" y="271" width="4" height="10" rx="2" opacity="0.7"/>
   </g>
 </svg>
