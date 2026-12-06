@@ -27,6 +27,7 @@ import {
   Sun,
   TrendingUp,
   Tv,
+  User,
   X,
   Youtube,
 } from 'lucide-react';
@@ -1032,6 +1033,49 @@ export default function HomePage() {
           <div>Motion Work · Laravel · Flutter · DaVinci Studio · Cubase 15</div>
         </footer>
       </main>
+
+      {/* Mobile-only Bottom Navigation Dock (Top header hidden on mobile) */}
+      <nav className="mobile-bottom-nav" aria-label="Mobile bottom navigation">
+        <a
+          href="#top"
+          className={`mobile-bottom-item ${activeSection === 'top' ? 'active' : ''}`}
+        >
+          <User size={17} strokeWidth={1.7} />
+          <span>{isBn ? 'পরিচিতি' : 'About'}</span>
+        </a>
+        <a
+          href="#experience"
+          className={`mobile-bottom-item ${activeSection === 'experience' ? 'active' : ''}`}
+        >
+          <Briefcase size={17} strokeWidth={1.7} />
+          <span>{isBn ? 'অভিজ্ঞতা' : 'Roles'}</span>
+        </a>
+        <a
+          href="#projects"
+          className={`mobile-bottom-item ${activeSection === 'projects' ? 'active' : ''}`}
+        >
+          <Layers size={17} strokeWidth={1.7} />
+          <span>{isBn ? 'প্রজেক্ট' : 'Projects'}</span>
+        </a>
+        <a
+          href="#studio"
+          className={`mobile-bottom-item ${
+            activeSection === 'capabilities' || activeSection === 'studio' ? 'active' : ''
+          }`}
+        >
+          <Camera size={17} strokeWidth={1.7} />
+          <span>{isBn ? 'স্টুডিও' : 'Studio'}</span>
+        </a>
+        <button
+          type="button"
+          className={`mobile-bottom-item ${cmdOpen ? 'active' : ''}`}
+          onClick={() => setCmdOpen(true)}
+          aria-label="Open menu and settings"
+        >
+          <Menu size={17} strokeWidth={1.7} />
+          <span>{isBn ? 'মেনু' : 'Menu'}</span>
+        </button>
+      </nav>
 
       {/* Project Detail Glass Modal */}
       {selectedProject && (
