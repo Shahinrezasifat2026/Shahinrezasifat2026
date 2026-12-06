@@ -1,33 +1,33 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { SiteProvider } from '@/components/SiteContext';
+import { AppShell } from '@/components/AppShell';
 
 export const metadata: Metadata = {
-  title: 'SM Shahin Reza Sifat — Creative Director, Full-Stack & Flutter Developer',
+  title: 'SM Shahin Reza Sifat — Software & Full-Stack Developer',
   description:
-    'Portfolio of SM Shahin Reza Sifat (এস এম শাহীন রেজা সিফাত · Sifat) from Gazipur & Kurigram, Bangladesh. Founder & CEO of Motion Work Creative Production House, former Senior Video Editor at GTV, and builder of Echom, PharmaPath, ProfitPal, Sifat’s Play, and SOUND BOX.',
+    'Coding & software engineering portfolio of SM Shahin Reza Sifat (এস এম শাহীন রেজা সিফাত · Sifat). Builder of Echom, PharmaPath, ProfitPal, Sifat’s Play, SOUND BOX, Loop Manager, and production Laravel/Flutter/C++ systems.',
   keywords: [
     'SM Shahin Reza Sifat',
     'Shahin Reza Sifat',
     'এস এম শাহীন রেজা সিফাত',
-    'Motion Work Creative Production House',
-    'Guardian Event Management and Media Corporation',
-    'Gazi TV',
+    'Laravel Developer',
+    'Flutter Developer',
+    'Python PyQt5',
+    'C++ JUCE',
     'Echom',
     'PharmaPath',
     'ProfitPal',
     "Sifat's Play",
     'SOUND BOX',
     'Loop Manager',
-    'Laravel Developer',
-    'Flutter Developer',
-    'C++ JUCE',
     'Gazipur Bangladesh',
   ],
   authors: [{ name: 'SM Shahin Reza Sifat' }],
   openGraph: {
-    title: 'SM Shahin Reza Sifat — Creative Director & Software Developer',
+    title: 'SM Shahin Reza Sifat — Software Engineering Portfolio',
     description:
-      '12+ years across media production, creative direction, and full-stack / Flutter / C++ software engineering.',
+      'Full-Stack Laravel, Flutter, Python (PyQt5), C++ (JUCE), and AI-assisted software engineering portfolio.',
     url: 'https://shahinrezasifat2026.github.io/Shahinrezasifat2026/',
     type: 'website',
   },
@@ -43,9 +43,9 @@ export default function RootLayout({
     '@type': 'Person',
     name: 'SM Shahin Reza Sifat',
     alternateName: ['Sifat', 'এস এম শাহীন রেজা সিফাত'],
-    jobTitle: 'Creative Director, Full-Stack & Flutter Developer, Audio/Video Producer',
+    jobTitle: 'Full-Stack, Flutter & Desktop Software Developer',
     description:
-      'Founder & CEO of Motion Work Creative Production House, Creative Director at Guardian Event Management & Media Corporation, former Senior Video Editor at Gazi TV (gtv), and developer of Echom, PharmaPath, ProfitPal, Sifat’s Play, and SOUND BOX.',
+      'Software engineer building multi-tenant Laravel SaaS platforms, offline-first Flutter & SQLite apps, Python/PyQt5 desktop tools, and C++/JUCE plugins.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Gazipur Chowrasta, Ward 17, Joydebpur Road',
@@ -56,17 +56,9 @@ export default function RootLayout({
       '@type': 'CollegeOrUniversity',
       name: 'Private University, Rajshahi (LL.B., 2019)',
     },
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Motion Work Creative Production House',
-    },
     sameAs: [
       'https://github.com/Shahinrezasifat2026',
       'https://www.facebook.com/Shahin.Reza.Sifat1997/',
-      'https://www.youtube.com/@SHAHINREZASIFAT2025',
-      'https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq',
-      'https://music.apple.com/artist/shahin-reza-sifat/1707159506',
-      'https://audiomack.com/shahin-reza-sifat',
     ],
   };
 
@@ -92,7 +84,9 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        {children}
+        <SiteProvider>
+          <AppShell>{children}</AppShell>
+        </SiteProvider>
       </body>
     </html>
   );
