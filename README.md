@@ -1,38 +1,12 @@
 <div align="center">
 
-<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
-    <img src="./assets/hero-banner.svg" alt="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer" width="100%" />
-  </picture>
-</a>
+<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-v2.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light-v2.svg" /><img src="./assets/hero-banner-v2.svg" alt="Shahin Reza Sifat — Laravel and Flutter Developer, SaaS Builder, Creative Producer" width="100%" /></picture></a>
 
 <br /><br />
 
-<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=10B981" alt="Live Next.js Portfolio" />
-</a>
-&nbsp;
-<a href="https://github.com/Shahinrezasifat2026">
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq">
-  <img src="https://img.shields.io/badge/Spotify-0F172A?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Spotify" />
-</a>
-&nbsp;
-<a href="https://music.apple.com/artist/shahin-reza-sifat/1707159506">
-  <img src="https://img.shields.io/badge/Apple%20Music-0F172A?style=for-the-badge&logo=applemusic&logoColor=FA243C" alt="Apple Music" />
-</a>
-&nbsp;
-<a href="https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w">
-  <img src="https://img.shields.io/badge/YouTube-0F172A?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" />
-</a>
-&nbsp;
-<a href="https://audiomack.com/shahin-reza-sifat">
-  <img src="https://img.shields.io/badge/Audiomack-0F172A?style=for-the-badge&logo=audiomack&logoColor=FFA200" alt="Audiomack" />
-</a>
+<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><img src="https://img.shields.io/badge/Live%20Portfolio-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=10B981" alt="Live Next.js Portfolio" /></a>&nbsp;<a href="https://github.com/Shahinrezasifat2026"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;<a href="https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w"><img src="https://img.shields.io/badge/YouTube-0F172A?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
+<br />
+<a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq"><img src="https://img.shields.io/badge/Spotify-0F172A?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Spotify" /></a>&nbsp;<a href="https://music.apple.com/artist/shahin-reza-sifat/1707159506"><img src="https://img.shields.io/badge/Apple%20Music-0F172A?style=for-the-badge&logo=applemusic&logoColor=FA243C" alt="Apple Music" /></a>&nbsp;<a href="https://audiomack.com/shahin-reza-sifat"><img src="https://img.shields.io/badge/Audiomack-0F172A?style=for-the-badge&logo=audiomack&logoColor=FFA200" alt="Audiomack" /></a>
 
 </div>
 
@@ -67,9 +41,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-showcase.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-showcase-light.svg" />
-    <img src="./assets/stats-showcase.svg" alt="Core Capabilities" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-showcase-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-showcase-light-v2.svg" />
+    <img src="./assets/stats-showcase-v2.svg" alt="Core Capabilities" width="100%" />
   </picture>
 </div>
 
@@ -144,12 +118,4 @@
 
 <br />
 
-<div align="center">
-  <a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light.svg" />
-      <img src="./assets/footer-banner.svg" alt="Shahin Reza Sifat — Gazipur, Bangladesh" width="100%" />
-    </picture>
-  </a>
-</div>
+<div align="center"><a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light.svg" /><img src="./assets/footer-banner.svg" alt="Shahin Reza Sifat — Gazipur, Bangladesh" width="100%" /></picture></a></div>
