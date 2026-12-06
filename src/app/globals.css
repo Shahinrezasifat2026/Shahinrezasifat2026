@@ -1319,6 +1319,212 @@ button:focus-visible {
   border-color: var(--surface-border);
 }
 
+/* Admin Login Gate, Loading States & Dashboard */
+.admin-auth-card {
+  max-width: 480px;
+  margin: 24px auto;
+  border-radius: var(--radius-xl);
+  padding: 30px;
+}
+
+.admin-auth-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.admin-auth-footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--divider-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.token-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--surface-border);
+  background: var(--surface-subtle);
+}
+
+.token-input-wrap:focus-within {
+  border-color: var(--glass-border-hover);
+  background: var(--surface-subtle-hover);
+}
+
+.token-input-wrap input {
+  border: none;
+  background: transparent;
+  padding: 0;
+  height: 100%;
+}
+
+.token-input-wrap input:focus {
+  background: transparent;
+}
+
+.token-eye-btn {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  display: grid;
+  place-items: center;
+  padding: 4px;
+}
+
+.token-eye-btn:hover {
+  color: var(--text-primary);
+}
+
+.auth-error-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+  font-size: 0.83rem;
+  margin-bottom: 14px;
+}
+
+[data-theme='light'] .auth-error-box {
+  color: #b91c1c;
+}
+
+.spin-icon {
+  animation: adminSpin 0.9s linear infinite;
+}
+
+@keyframes adminSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.skeleton-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.skeleton-bar {
+  height: 12px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  animation: skeletonPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes skeletonPulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.95; }
+}
+
+.admin-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.admin-user-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-avatar-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--surface-border);
+  object-fit: cover;
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  color: var(--text-primary);
+}
+
+.admin-row-thumb {
+  width: 44px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--surface-border);
+  flex-shrink: 0;
+}
+
+.btn-danger-sm {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  background: rgba(239, 68, 68, 0.16);
+  color: #fca5a5;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+[data-theme='light'] .btn-danger-sm {
+  color: #b91c1c;
+}
+
+.admin-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 14px;
+  background: var(--glass-modal);
+  backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border-hover);
+  box-shadow: var(--glass-shadow);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  animation: slideUp 0.18s ease;
+}
+
+.admin-toast.error {
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+@media (max-width: 768px) {
+  .admin-toast {
+    left: 14px;
+    right: 14px;
+    bottom: 84px;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 960px) {
   body {
     background-attachment: scroll;
