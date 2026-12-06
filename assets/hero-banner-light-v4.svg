@@ -1,0 +1,107 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SM Shahin Reza Sifat — Creative Director, Full-Stack &amp; Flutter Developer, Audio/Video Producer">
+  <defs>
+    <linearGradient id="canvasBgLight4" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F4F6"/>
+      <stop offset="100%" stop-color="#ECEEF2"/>
+    </linearGradient>
+    <radialGradient id="topSheenLight4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 -30) rotate(90) scale(240 640)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassPanelLight4" x1="0" y1="0" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="hairlineLight4" x1="48" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#canvasBgLight4)" stroke="#D4D4D8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#topSheenLight4)"/>
+
+  <g opacity="0.045" stroke="#09090B" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/>
+    <line x1="600" y1="0" x2="600" y2="360"/>
+    <line x1="800" y1="0" x2="800" y2="360"/>
+    <line x1="1000" y1="0" x2="1000" y2="360"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+  </g>
+
+  <rect x="24" y="24" width="1152" height="312" rx="18" fill="url(#glassPanelLight4)" stroke="#09090B" stroke-opacity="0.085" stroke-width="1"/>
+  <line x1="64" y1="24.5" x2="1136" y2="24.5" stroke="url(#hairlineLight4)" stroke-width="1"/>
+
+  <rect x="56" y="48" width="332" height="30" rx="15" fill="#09090B" fill-opacity="0.04" stroke="#09090B" stroke-opacity="0.10" stroke-width="1"/>
+  <path d="M74 66.5C74 66.5 78.5 62.6 78.5 59.5C78.5 57.0 76.5 55 74 55C71.5 55 69.5 57.0 69.5 59.5C69.5 62.6 74 66.5 74 66.5Z" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="74" cy="59.5" r="1.4" fill="#52525B"/>
+  <text x="88" y="67" fill="#3F3F46" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.2">
+    Gazipur &amp; Dhaka, Bangladesh  ·  Motion Work
+  </text>
+
+  <text x="56" y="132" fill="#09090B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">
+    SM Shahin Reza Sifat
+  </text>
+  <text x="56" y="164" fill="#71717A" font-family="'Segoe UI', 'Noto Sans Bengali', Roboto, Arial, sans-serif" font-size="18" font-weight="500">
+    এস এম শাহীন রেজা সিফাত (সিফাত)  ·  LL.B. (2019)
+  </text>
+
+  <text x="56" y="204" fill="#18181B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="16.5" font-weight="600">
+    Creative Director  ·  Full-Stack &amp; Flutter Developer  ·  Audio/Video Producer
+  </text>
+  <text x="56" y="232" fill="#52525B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13.5" font-weight="400">
+    Founder &amp; CEO @ Motion Work · Creative Director @ Guardian Media · Ex-Sr. Editor @ GTV
+  </text>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12" font-weight="500">
+    <rect x="56" y="264" width="166" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#09090B" stroke-opacity="0.10" stroke-width="1"/>
+    <path d="M74 278L70 282L74 286M82 278L86 282L82 286M79 276L77 288" stroke="#18181B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="94" y="286.5" fill="#18181B">Laravel · Flutter · C++</text>
+
+    <rect x="234" y="264" width="172" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#09090B" stroke-opacity="0.10" stroke-width="1"/>
+    <polygon points="250,276 260,282 250,288" stroke="#18181B" stroke-width="1.35" stroke-linejoin="round"/>
+    <text x="269" y="286.5" fill="#18181B">DaVinci · Cubase · AE</text>
+
+    <rect x="418" y="264" width="142" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#09090B" stroke-opacity="0.10" stroke-width="1"/>
+    <circle cx="436" cy="282" r="5.5" stroke="#18181B" stroke-width="1.35"/>
+    <path d="M436 279V282L438 283.5" stroke="#18181B" stroke-width="1.25" stroke-linecap="round"/>
+    <text x="450" y="286.5" fill="#18181B">12+ Yrs Studio</text>
+
+    <rect x="572" y="264" width="150" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#09090B" stroke-opacity="0.10" stroke-width="1"/>
+    <rect x="588" y="276" width="12" height="12" rx="2.5" stroke="#18181B" stroke-width="1.35"/>
+    <line x1="588" y1="281" x2="600" y2="281" stroke="#18181B" stroke-width="1.2"/>
+    <text x="608" y="286.5" fill="#18181B">PyQt5 &amp; JUCE</text>
+  </g>
+
+  <rect x="756" y="48" width="388" height="252" rx="16" fill="#FFFFFF" fill-opacity="0.75" stroke="#09090B" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="776" y1="48.5" x2="1124" y2="48.5" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1"/>
+
+  <text x="780" y="80" fill="#09090B" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Studio &amp; Engineering Profile</text>
+  <rect x="1078" y="64" width="44" height="22" rx="7" fill="#09090B" fill-opacity="0.05" stroke="#09090B" stroke-opacity="0.11"/>
+  <text x="1100" y="79" text-anchor="middle" fill="#09090B" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">SIFAT</text>
+  <line x1="780" y1="96" x2="1120" y2="96" stroke="#09090B" stroke-opacity="0.08"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
+    <text x="780" y="124" fill="#71717A">Studio</text>
+    <text x="1120" y="124" text-anchor="end" fill="#18181B" font-weight="500">Motion Work (Gazipur &amp; Dhaka)</text>
+    <line x1="780" y1="138" x2="1120" y2="138" stroke="#09090B" stroke-opacity="0.06"/>
+
+    <text x="780" y="162" fill="#71717A">Code</text>
+    <text x="1120" y="162" text-anchor="end" fill="#18181B" font-weight="500">Laravel · Flutter · PyQt5 · JUCE</text>
+    <line x1="780" y1="176" x2="1120" y2="176" stroke="#09090B" stroke-opacity="0.06"/>
+
+    <text x="780" y="200" fill="#71717A">Post &amp; DAW</text>
+    <text x="1120" y="200" text-anchor="end" fill="#18181B" font-weight="500">DaVinci Studio · AE · Cubase 15</text>
+    <line x1="780" y1="214" x2="1120" y2="214" stroke="#09090B" stroke-opacity="0.06"/>
+
+    <text x="780" y="238" fill="#71717A">Camera Rig</text>
+    <text x="1120" y="238" text-anchor="end" fill="#18181B" font-weight="500">Sony A7 IV · ZV-E10 II · Mavic Air 2</text>
+    <line x1="780" y1="252" x2="1120" y2="252" stroke="#09090B" stroke-opacity="0.06"/>
+
+    <text x="780" y="276" fill="#71717A">Hometown</text>
+    <text x="1120" y="276" text-anchor="end" fill="#52525B" font-weight="500">Kurigram → Gazipur, Bangladesh</text>
+  </g>
+</svg>

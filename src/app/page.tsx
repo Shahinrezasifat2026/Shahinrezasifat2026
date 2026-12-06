@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from 'react';
 import {
   ArrowUpRight,
-  Building2,
-  Calculator,
+  Briefcase,
+  Camera,
   Check,
   Code2,
   Command,
@@ -12,21 +12,27 @@ import {
   Disc3,
   Film,
   Github,
+  Globe,
+  GraduationCap,
   Layers,
   MapPin,
+  Menu,
   Moon,
   Music2,
   Play,
   ShoppingBag,
+  Sliders,
   Smartphone,
   Stethoscope,
   Sun,
   TrendingUp,
+  Tv,
   X,
   Youtube,
 } from 'lucide-react';
 
-type Category = 'all' | 'saas' | 'operations' | 'media';
+type Category = 'all' | 'saas' | 'mobile' | 'audio' | 'media';
+type SectionId = 'top' | 'experience' | 'projects' | 'capabilities' | 'studio';
 
 interface Project {
   id: string;
@@ -35,7 +41,9 @@ interface Project {
   category: Exclude<Category, 'all'>;
   categoryLabel: string;
   summary: string;
+  summaryBn: string;
   details: string;
+  detailsBn: string;
   highlights: string[];
   tags: string[];
   featured?: boolean;
@@ -44,147 +52,186 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
-    id: 'pharmapath',
+    id: 'echom',
     index: '01',
-    name: 'PharmaPath',
-    category: 'operations',
-    categoryLabel: 'Healthcare',
+    name: 'Echom',
+    category: 'saas',
+    categoryLabel: 'SaaS Commerce',
     summary:
-      'Pharmacy and healthcare workflow management solution built for operational speed, inventory accuracy, and daily reliability.',
+      'Multi-tenant Laravel & MySQL e-commerce platform featuring POS billing, order tracking, customer live chat, and employee management.',
+    summaryBn:
+      'POS বিলিং, অর্ডার ট্র্যাকিং, কাস্টমার চ্যাট এবং এমপ্লয়ি ম্যানেজমেন্টসহ মাল্টি-টেন্যান্ট Laravel ও MySQL ই-কমার্স প্ল্যাটফর্ম।',
     details:
-      'Designed around practical pharmacy and clinical operations, PharmaPath streamlines stock workflows, billing speed, and daily inventory visibility.',
+      'Engineered as a scalable multi-tenant SaaS commerce system uniting merchant storefronts, point-of-sale counter operations, real-time order pipelines, integrated customer support chat, and staff role controls.',
+    detailsBn:
+      'মার্চেন্ট স্টোরফ্রন্ট, POS কাউন্টার অপারেশন, অর্ডার ট্র্যাকিং, কাস্টমার লাইভ চ্যাট এবং এমপ্লয়ি ম্যানেজমেন্ট একসাথে পরিচালনার জন্য নির্মিত মাল্টি-টেন্যান্ট Laravel ও MySQL প্ল্যাটফর্ম।',
     highlights: [
-      'Structured pharmacy inventory & batch tracking',
-      'Fast daily counter and operational workflows',
-      'Clean UI built for real-world retail speed',
+      'Multi-tenant storefront & merchant architecture',
+      'Integrated POS counter, order tracking & inventory',
+      'Built-in customer chat and employee role management',
     ],
-    tags: ['Laravel', 'Healthcare', 'Workflow'],
+    tags: ['Laravel', 'PHP', 'MySQL', 'Multi-Tenant', 'POS'],
     featured: true,
-    icon: <Stethoscope size={18} strokeWidth={1.6} />,
+    icon: <ShoppingBag size={18} strokeWidth={1.6} />,
   },
   {
-    id: 'tally-book',
+    id: 'pharmapath',
     index: '02',
-    name: 'Tally Book',
-    category: 'saas',
-    categoryLabel: 'Accounting',
+    name: 'PharmaPath',
+    category: 'mobile',
+    categoryLabel: 'Healthcare AI',
     summary:
-      'Practical accounting and ledger tracking tool engineered for crisp daily bookkeeping and clear financial records.',
+      'Offline-first Flutter & SQLite medicine reference and pharmaceutical learning app for Bangladesh with OpenRouter AI prescription analysis and Bangla–English search.',
+    summaryBn:
+      'বাংলাদেশ মার্কেটের জন্য OpenRouter AI প্রেসক্রিপশন অ্যানালাইসিস এবং বাংলা-ইংরেজি সার্চসহ অফলাইন-ফার্স্ট Flutter ও SQLite মেডিসিন রেফারেন্স অ্যাপ।',
     details:
-      'A focused bookkeeping companion built to simplify daily debit/credit records, party balances, and clean account summaries without unnecessary complexity.',
+      'Built specifically for the Bangladesh healthcare ecosystem with instant offline SQLite drug reference lookup, bilingual Bangla–English search, and OpenRouter AI-assisted prescription analysis.',
+    detailsBn:
+      'বাংলাদেশের ফার্মেসি ও মেডিকেল লার্নিংয়ের জন্য অফলাইন SQLite ড্রাগ ডেটাবেজ, বাংলা-ইংরেজি সার্চ এবং OpenRouter AI প্রেসক্রিপশন অ্যানালাইসিস সুবিধাযুক্ত Flutter অ্যাপ।',
     highlights: [
-      'Clear customer & supplier ledger workflows',
-      'Fast transaction entry with instant balance views',
-      'Built for small business clarity',
+      'Offline-first SQLite medicine & brand database',
+      'OpenRouter AI prescription analysis workflow',
+      'Fast bilingual Bangla & English drug search',
     ],
-    tags: ['Accounting', 'Ledger', 'Business Tool'],
-    icon: <Calculator size={18} strokeWidth={1.6} />,
+    tags: ['Flutter', 'Dart', 'SQLite', 'OpenRouter AI'],
+    icon: <Stethoscope size={18} strokeWidth={1.6} />,
   },
   {
     id: 'profitpal',
     index: '03',
-    name: 'ProfitPal',
-    category: 'saas',
-    categoryLabel: 'Finance',
+    name: 'ProfitPal (আমার খরচ)',
+    category: 'mobile',
+    categoryLabel: 'Finance & POS',
     summary:
-      'Profit and financial tracking application helping businesses monitor margins, cash flow, and operational performance.',
+      'Offline-first Flutter app for personal finance tracking, POS billing, customer due (baki) management, and daily inventory control.',
+    summaryBn:
+      'পার্সোনাল ফাইন্যান্স, POS বিলিং, বাকি (Due) ট্র্যাকিং এবং ইনভেন্টরি ম্যানেজমেন্টের জন্য অফলাইন-ফার্স্ট Flutter অ্যাপ।',
     details:
-      'ProfitPal gives founders and operators clear visibility into net margins, recurring expenses, and day-to-day profitability metrics.',
+      'Designed for shop owners and personal budgeting—combining expense ledgers, quick POS invoicing, supplier/customer baki tracking, and offline inventory monitoring.',
+    detailsBn:
+      'ব্যক্তিগত খরচ এবং ছোট ব্যবসার প্রতিদিনের হিসাব, POS বিলিং, বাকি ট্র্যাকিং ও স্টক ম্যানেজমেন্টের জন্য অফলাইন-ফার্স্ট মোবাইল সমাধান।',
     highlights: [
-      'Margin & cash-flow focused tracking',
-      'Structured expense and revenue reporting',
-      'Actionable operational insights',
+      'Personal finance & daily business cash-flow ledger',
+      'Offline POS billing & due/baki customer tracking',
+      'Local SQLite inventory & margin reporting',
     ],
-    tags: ['Finance', 'Analytics', 'SaaS'],
+    tags: ['Flutter', 'SQLite', 'POS', 'Finance'],
     icon: <TrendingUp size={18} strokeWidth={1.6} />,
   },
   {
-    id: 'ecommerce-saas',
-    index: '04',
-    name: 'E-commerce SaaS',
-    category: 'saas',
-    categoryLabel: 'Commerce',
-    summary:
-      'Multi-tenant, scalable commerce platform concept and build designed for modern online storefronts.',
-    details:
-      'Multi-tenant commerce architecture supporting independent merchant storefronts, catalog workflows, and scalable SaaS operations.',
-    highlights: [
-      'Multi-tenant storefront architecture',
-      'Modular catalog, order & merchant management',
-      'Scalable Laravel backend foundation',
-    ],
-    tags: ['Multi-Tenant', 'SaaS Architecture', 'Laravel'],
-    icon: <ShoppingBag size={18} strokeWidth={1.6} />,
-  },
-  {
-    id: 'mm-dhms',
-    index: '05',
-    name: 'MM-DHMS',
-    category: 'operations',
-    categoryLabel: 'Management',
-    summary:
-      'Structured digital management system project focused on record integrity and repeatable operational workflows.',
-    details:
-      'Digital management system project uniting structured data modeling, role-aware operations, and dependable daily record management.',
-    highlights: [
-      'Structured record & workflow management',
-      'Clean system design and operational control',
-      'Built for reliability in daily use',
-    ],
-    tags: ['System Design', 'Laravel', 'Operations'],
-    icon: <Layers size={18} strokeWidth={1.6} />,
-  },
-  {
-    id: 'real-estate',
-    index: '06',
-    name: 'Real Estate App',
-    category: 'media',
-    categoryLabel: 'Property',
-    summary:
-      'Property listing and management application with clean mobile UX for discovery, listings, and client operations.',
-    details:
-      'Mobile-first property discovery and management experience combining crisp visual presentation with practical search and listing workflows.',
-    highlights: [
-      'Clean property browsing & detail views',
-      'Cross-platform Flutter mobile experience',
-      'Designed for visual clarity & speed',
-    ],
-    tags: ['Flutter', 'Mobile App', 'Property'],
-    icon: <Building2 size={18} strokeWidth={1.6} />,
-  },
-  {
     id: 'sifats-play',
-    index: '07',
-    name: "Sifat's Play",
-    category: 'media',
-    categoryLabel: 'Media',
+    index: '04',
+    name: "Sifat's Play (All in One)",
+    category: 'mobile',
+    categoryLabel: 'Media App',
     summary:
-      'Media and interactive application project bridging full-stack product engineering with audio-visual storytelling.',
+      'All-in-One Flutter media player and video downloader crafted for smooth playback and everyday media utility.',
+    summaryBn:
+      'দৈনন্দিন ব্যবহারের জন্য দ্রুতগতির Flutter মিডিয়া প্লেয়ার ও ভিডিও ডাউনলোডার অ্যাপ।',
     details:
-      'An interactive media application uniting 12+ years of audio-visual production sensibility with modern Flutter & full-stack engineering.',
+      'Unites responsive Flutter video/audio playback controls with built-in media downloading and clean audio-visual studio ergonomics.',
+    detailsBn:
+      'অডিও-ভিজ্যুয়াল প্রোডাকশন অভিজ্ঞতা ও Flutter ইঞ্জিনিয়ারিংয়ের সমন্বয়ে তৈরি অল-ইন-ওয়ান মিডিয়া প্লেয়ার এবং ভিডিও ডাউনলোডার অ্যাপ।',
     highlights: [
-      'Audio-visual & interactive playback focus',
-      'Crafted with strong media UX sensibility',
-      'Bridging creative production and mobile dev',
+      'Unified audio & video playback experience',
+      'Built-in video downloader workflow',
+      'Designed with 12+ years of media UX craft',
     ],
-    tags: ['Media App', 'Flutter', 'Interactive'],
+    tags: ['Flutter', 'Dart', 'Media Player', 'Downloader'],
     icon: <Play size={18} strokeWidth={1.6} />,
+  },
+  {
+    id: 'sound-box-loop',
+    index: '05',
+    name: 'SOUND BOX & Loop Manager',
+    category: 'audio',
+    categoryLabel: 'Audio & VST3',
+    summary:
+      'Python & PyQt5 sound effects manager built for DaVinci Resolve workflows alongside a C++ & JUCE VST3 audio loop plugin.',
+    summaryBn:
+      'DaVinci Resolve-এর জন্য Python ও PyQt5 সাউন্ড ইফেক্টস ম্যানেজার এবং C++ ও JUCE ভিত্তিক VST3 অডিও লুপ প্লাগইন।',
+    details:
+      'Custom studio tooling engineered to solve real post-production bottlenecks: instant SFX auditioning/import for DaVinci Resolve (Python/PyQt5) and DAW-ready loop management in C++ & JUCE (VST3).',
+    detailsBn:
+      'পোস্ট-প্রোডাকশন ও মিউজিক প্রোডাকশনের গতি বাড়াতে তৈরি ডেডিকেটেড টুল—DaVinci Resolve-এর জন্য Python/PyQt5 SFX ম্যানেজার এবং DAW-এর জন্য C++/JUCE VST3 প্লাগইন।',
+    highlights: [
+      'SOUND BOX: PyQt5 desktop SFX browser for DaVinci Resolve',
+      'Loop Manager: Native C++ & JUCE VST3 audio plugin',
+      'Built directly for Cubase, Studio One & Resolve workflows',
+    ],
+    tags: ['Python', 'PyQt5', 'C++', 'JUCE', 'VST3'],
+    icon: <Sliders size={18} strokeWidth={1.6} />,
+  },
+  {
+    id: 'web-deployments',
+    index: '06',
+    name: 'Web, E-Commerce & ISP Portals',
+    category: 'saas',
+    categoryLabel: 'Production Web',
+    summary:
+      'Live client platforms including cavalier.bd, desherbazar.bd (official Faizan products), ecommerce.truegentfashion.com, motionwork-tali.top, and GH Network ISP Portal.',
+    summaryBn:
+      'cavalier.bd, desherbazar.bd (ফাইজান-এর অফিসিয়াল পণ্য), ecommerce.truegentfashion.com, motionwork-tali.top এবং GH Network ISP ম্যানেজমেন্ট পোর্টাল।',
+    details:
+      'Production web deployments spanning brand e-commerce storefronts (Cavalier BD, Desher Bazar BD, TrueGent Fashion), Motion Work digital ledger/web tools, and ISP subscriber/billing management.',
+    detailsBn:
+      'লাইভ ই-কমার্স স্টোরফ্রন্ট (cavalier.bd, desherbazar.bd, truegentfashion), motionwork-tali.top এবং GH Network ISP ম্যানেজমেন্ট সিস্টেম।',
+    highlights: [
+      'cavalier.bd & ecommerce.truegentfashion.com storefronts',
+      'desherbazar.bd featuring official Faizan product catalog',
+      'motionwork-tali.top & GH Network ISP Management Portal',
+    ],
+    tags: ['Laravel', 'PHP', 'Tailwind CSS', 'E-Commerce', 'ISP'],
+    icon: <Globe size={18} strokeWidth={1.6} />,
+  },
+  {
+    id: 'media-productions',
+    index: '07',
+    name: 'Music Videos & Studio Productions',
+    category: 'media',
+    categoryLabel: 'Cinema & Audio',
+    summary:
+      'Directed and produced music videos including "দূর আরব", "স্বপ্ন গুলো স্বপ্নই থেকে যায়", "ও মাঝি ভাই", "এশকের প্রদীপ", plus corporate event & broadcast coverage.',
+    summaryBn:
+      '"দূর আরব", "স্বপ্ন গুলো স্বপ্নই থেকে যায়", "ও মাঝি ভাই", "এশকের প্রদীপ"সহ বিভিন্ন মিউজিক ভিডিও, অডিও প্রোডাকশন ও কর্পোরেট ইভেন্ট কভারেজ।',
+    details:
+      'End-to-end direction, cinematography, color grading, VFX/motion graphics, sound design, and mastering delivered across music videos, TV broadcast, and commercial brand events.',
+    detailsBn:
+      'স্ক্রিপ্টিং, ডিরেকশন, সিনেমাটোগ্রাফি, কালার গ্রেডিং, মোশন গ্রাফিক্স এবং সাউন্ড ডিজাইনসহ পূর্ণাঙ্গ মিউজিক ভিডিও ও কর্পোরেট প্রোডাকশন।',
+    highlights: [
+      'Music Videos: দূর আরব, স্বপ্ন গুলো স্বপ্নই থেকে যায়, ও মাঝি ভাই, এশকের প্রদীপ',
+      'Video Direction: নাইওরের পালকি (2025), মাঝে মাঝে মাঝ রাতে (2026)',
+      'Singles & EPs: Durjog, Surah Al-Waqiah, Ar-Rahman, Hashr & more',
+    ],
+    tags: ['DaVinci Studio', 'After Effects', 'Cubase 15', 'Sony A7 IV'],
+    icon: <Film size={18} strokeWidth={1.6} />,
   },
 ];
 
-const FILTERS: { id: Category; label: string }[] = [
-  { id: 'all', label: 'All (7)' },
-  { id: 'saas', label: 'Business & SaaS' },
-  { id: 'operations', label: 'Healthcare & Ops' },
-  { id: 'media', label: 'Property & Media' },
+const FILTERS: { id: Category; labelEn: string; labelBn: string }[] = [
+  { id: 'all', labelEn: 'All (7)', labelBn: 'সবগুলো (৭)' },
+  { id: 'saas', labelEn: 'SaaS & Web', labelBn: 'SaaS ও ওয়েব' },
+  { id: 'mobile', labelEn: 'Mobile & AI', labelBn: 'মোবাইল ও AI' },
+  { id: 'audio', labelEn: 'Audio & C++', labelBn: 'অডিও ও C++' },
+  { id: 'media', labelEn: 'Cinema & Media', labelBn: 'মিডিয়া ও ভিডিও' },
+];
+
+const NAV_ITEMS: { id: SectionId; href: string; labelEn: string; labelBn: string }[] = [
+  { id: 'top', href: '#top', labelEn: 'Overview', labelBn: 'পরিচিতি' },
+  { id: 'experience', href: '#experience', labelEn: 'Experience', labelBn: 'অভিজ্ঞতা' },
+  { id: 'projects', href: '#projects', labelEn: 'Projects', labelBn: 'প্রজেক্ট' },
+  { id: 'capabilities', href: '#capabilities', labelEn: 'Stack & AI', labelBn: 'টেক ও AI' },
+  { id: 'studio', href: '#studio', labelEn: 'Studio & Gear', labelBn: 'স্টুডিও ও গিয়ার' },
 ];
 
 export default function HomePage() {
   const [activeFilter, setActiveFilter] = useState<Category>('all');
+  const [activeSection, setActiveSection] = useState<SectionId>('top');
   const [lang, setLang] = useState<'en' | 'bn'>('en');
   const [theme, setTheme] = useState<'dark' | 'light'>('dark');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [cmdOpen, setCmdOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [bdTime, setBdTime] = useState<string>('00:00 BDT');
 
   useEffect(() => {
@@ -209,6 +256,26 @@ export default function HomePage() {
     updateClock();
     const timer = setInterval(updateClock, 30000);
 
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y < 220) {
+        setActiveSection('top');
+        return;
+      }
+      const ids: SectionId[] = ['experience', 'projects', 'capabilities', 'studio'];
+      let currentActive: SectionId = 'top';
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 160) {
+            currentActive = id;
+          }
+        }
+      }
+      setActiveSection(currentActive);
+    };
+
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
@@ -216,12 +283,16 @@ export default function HomePage() {
       } else if (e.key === 'Escape') {
         setSelectedProject(null);
         setCmdOpen(false);
+        setMobileMenuOpen(false);
       }
     };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('keydown', onKeyDown);
 
     return () => {
       clearInterval(timer);
+      window.removeEventListener('scroll', onScroll);
       window.removeEventListener('keydown', onKeyDown);
     };
   }, []);
@@ -250,32 +321,63 @@ export default function HomePage() {
       ? PROJECTS
       : PROJECTS.filter((p) => p.category === activeFilter);
 
+  const isBn = lang === 'bn';
+
   return (
     <div id="top">
+      {/* Upgraded Floating Frosted-Glass Navigation Dock */}
       <div className="nav-wrap">
         <header className="navbar">
-          <a href="#top" className="brand">
+          <a href="#top" className="brand" onClick={() => setMobileMenuOpen(false)}>
             <span className="brand-mark">SR</span>
-            <span>Shahin Reza Sifat</span>
+            <span className="brand-meta">
+              <span>{isBn ? 'এস এম শাহীন রেজা সিফাত' : 'SM Shahin Reza Sifat'}</span>
+              <span className="brand-sub">Motion Work · Gazipur &amp; Dhaka</span>
+            </span>
           </a>
 
-          <nav className="nav-links" aria-label="Primary navigation">
-            <a href="#projects">Projects</a>
-            <a href="#capabilities">Stack</a>
-            <a href="#studio">Creative</a>
-          </nav>
+          <div className="nav-track">
+            <nav className="nav-links" aria-label="Primary navigation">
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  className={activeSection === item.id ? 'active' : ''}
+                >
+                  {isBn ? item.labelBn : item.labelEn}
+                </a>
+              ))}
+            </nav>
+          </div>
 
           <div className="nav-actions">
             <button
               type="button"
               className="cmd-trigger"
               onClick={() => setCmdOpen(true)}
-              aria-label="Open command menu"
+              aria-label="Open quick menu"
             >
               <Command size={13} strokeWidth={1.8} />
-              <span>Menu</span>
+              <span>{isBn ? 'মেনু' : 'Quick'}</span>
               <span className="kbd-hint mono">⌘K</span>
             </button>
+
+            <div className="lang-segmented" role="group" aria-label="Language switcher">
+              <button
+                type="button"
+                className={`lang-seg-btn ${lang === 'en' ? 'active' : ''}`}
+                onClick={() => setLang('en')}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                className={`lang-seg-btn ${lang === 'bn' ? 'active' : ''}`}
+                onClick={() => setLang('bn')}
+              >
+                বাংলা
+              </button>
+            </div>
 
             <button
               type="button"
@@ -291,15 +393,6 @@ export default function HomePage() {
               )}
             </button>
 
-            <button
-              type="button"
-              className="lang-toggle"
-              onClick={() => setLang(lang === 'en' ? 'bn' : 'en')}
-              aria-label="Toggle language"
-            >
-              {lang === 'en' ? 'বাংলা' : 'EN'}
-            </button>
-
             <a
               href="https://github.com/Shahinrezasifat2026"
               target="_blank"
@@ -309,8 +402,52 @@ export default function HomePage() {
               <Github size={14} strokeWidth={2} />
               <span>GitHub</span>
             </a>
+
+            <button
+              type="button"
+              className="icon-btn mobile-menu-btn"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
+            >
+              {mobileMenuOpen ? <X size={16} /> : <Menu size={16} />}
+            </button>
           </div>
         </header>
+
+        {mobileMenuOpen && (
+          <div className="mobile-nav-drawer" role="region" aria-label="Mobile navigation">
+            <div className="mobile-nav-links">
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  className={activeSection === item.id ? 'active' : ''}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {isBn ? item.labelBn : item.labelEn}
+                </a>
+              ))}
+              <button
+                type="button"
+                className="cmd-item"
+                style={{
+                  background: 'var(--surface-subtle)',
+                  border: '1px solid var(--surface-border)',
+                  borderRadius: '12px',
+                  padding: '10px 12px',
+                }}
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setCmdOpen(true);
+                }}
+              >
+                <span>{isBn ? 'কুইক মেনু (⌘K)' : 'Quick Menu (⌘K)'}</span>
+                <Command size={14} />
+              </button>
+            </div>
+          </div>
+        )}
       </div>
 
       <main className="container">
@@ -320,48 +457,55 @@ export default function HomePage() {
             <div className="hero-main">
               <div className="meta-pill">
                 <MapPin size={13} strokeWidth={1.7} />
-                <span>Gazipur, Bangladesh</span>
+                <span>
+                  {isBn
+                    ? 'গাজীপুর চৌরাস্তা · মূল নিবাস: কুড়িগ্রাম, বাংলাদেশ'
+                    : 'Gazipur Chowrasta · Hometown: Kurigram, Bangladesh'}
+                </span>
               </div>
 
-              <h1 className="hero-title">Shahin Reza Sifat</h1>
+              <h1 className="hero-title">
+                {isBn ? 'এস এম শাহীন রেজা সিফাত' : 'SM Shahin Reza Sifat'}
+              </h1>
               <p className="hero-subtitle">
-                {lang === 'en'
-                  ? 'Laravel & Flutter Developer · SaaS Builder · Creative Producer'
-                  : 'শাহিন রেজা সিফাত · Laravel ও Flutter ডেভেলপার · ক্রিয়েটিভ প্রোডিউসার'}
+                {isBn
+                  ? 'ডাক নাম: সিফাত · ক্রিয়েটিভ ডিরেক্টর, ফুল-স্ট্যাক ও Flutter ডেভেলপার'
+                  : 'Sifat · Creative Director, Full-Stack & Flutter Developer, Audio/Video Producer'}
               </p>
 
               <p className="hero-copy">
-                {lang === 'en'
-                  ? 'I build web applications, mobile apps, and business management tools using Laravel, Flutter, and modern AI-assisted workflows (Cursor AI). Alongside software development, I bring 12+ years of hands-on experience in creative production, visual storytelling, and entrepreneurial operations—giving me a practical eye for product UX, workflow speed, and real-world business needs.'
-                  : 'আমি Laravel, Flutter এবং আধুনিক AI-সহায়ক ওয়ার্কফ্লো (Cursor AI) ব্যবহার করে ওয়েব অ্যাপ্লিকেশন, মোবাইল অ্যাপ এবং বিজনেস ম্যানেজমেন্ট টুল তৈরি করি। সফটওয়্যার ডেভেলপমেন্টের পাশাপাশি ক্রিয়েটিভ প্রোডাকশন, ভিজ্যুয়াল স্টোরিটেলিং ও উদ্যোক্তা পরিচালনায় আমার রয়েছে ১২+ বছরের বাস্তব অভিজ্ঞতা।'}
+                {isBn
+                  ? 'মিডিয়া প্রোডাকশন, ক্রিয়েটিভ ডিরেকশন ও সফটওয়্যার ডেভেলপমেন্টে আমার রয়েছে প্রায় ১২ বছরের বাস্তব অভিজ্ঞতা। Motion Work Creative Production House-এর প্রতিষ্ঠাতা ও সিইও, Guardian Event Management & Media Corporation-এর ক্রিয়েটিভ ডিরেক্টর এবং গাজী টিভি (gtv)-এর সাবেক সিনিয়র ভিডিও এডিটর হিসেবে কাজের পাশাপাশি Laravel, Flutter, Python (PyQt5) এবং C++ (JUCE) দিয়ে SaaS, মোবাইল অ্যাপ ও স্টুডিও টুল তৈরি করছি।'
+                  : 'With ~12 years across media production, creative direction, and software engineering, I serve as Founder & CEO of Motion Work Creative Production House (Gazipur & Moghbazar, Dhaka), Creative Director at Guardian Event Management & Media Corporation, and former Senior Video Editor at Gazi TV (gtv)—building Laravel SaaS, Flutter apps, PyQt5 utilities, and C++ JUCE audio plugins.'}
               </p>
 
               <div className="hero-buttons">
                 <a href="#projects" className="btn-primary">
-                  <span>Explore Projects</span>
+                  <span>{isBn ? 'প্রজেক্ট দেখুন' : 'Explore Projects'}</span>
                   <ArrowUpRight size={16} strokeWidth={2} />
                 </a>
                 <a
-                  href="https://github.com/Shahinrezasifat2026/Shahinrezasifat2026"
+                  href="https://github.com/Shahinrezasifat2026"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-glass"
                 >
                   <Github size={16} strokeWidth={1.7} />
-                  <span>Repository</span>
+                  <span>GitHub</span>
                 </a>
-                <button
-                  type="button"
+                <a
+                  href="https://www.youtube.com/@SHAHINREZASIFAT2025"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-glass"
-                  onClick={() => setCmdOpen(true)}
                 >
-                  <Command size={15} strokeWidth={1.7} />
-                  <span>Quick Jump</span>
-                </button>
+                  <Youtube size={16} strokeWidth={1.7} />
+                  <span>YouTube</span>
+                </a>
               </div>
             </div>
 
-            {/* Frosted Glass Identity Card */}
+            {/* Minimal Frosted Glass Identity Console */}
             <aside
               className="glass glass-spotlight identity-card"
               onMouseMove={handleSpotlight}
@@ -370,8 +514,8 @@ export default function HomePage() {
                 <div className="identity-avatar">
                   <div className="avatar-circle">SR</div>
                   <div>
-                    <div className="identity-name">Shahin Reza Sifat</div>
-                    <div className="identity-handle mono">@Shahinrezasifat2026</div>
+                    <div className="identity-name">SM Shahin Reza Sifat</div>
+                    <div className="identity-handle mono">Sifat · @Shahinrezasifat2026</div>
                   </div>
                 </div>
                 <div className="clock-pill mono">{bdTime}</div>
@@ -379,39 +523,43 @@ export default function HomePage() {
 
               <div className="identity-rows">
                 <div className="identity-row">
-                  <span className="identity-key">Primary Stack</span>
-                  <span className="identity-val">Laravel · Flutter · Cursor AI</span>
+                  <span className="identity-key">{isBn ? 'অবস্থান' : 'Location'}</span>
+                  <span className="identity-val">Gazipur Chowrasta (Ward 17)</span>
                 </div>
                 <div className="identity-row">
-                  <span className="identity-key">Active Builds</span>
-                  <span className="identity-val">7 Business &amp; SaaS Products</span>
+                  <span className="identity-key">{isBn ? 'মূল নিবাস' : 'Hometown'}</span>
+                  <span className="identity-val">Andharijhar, Kurigram</span>
                 </div>
                 <div className="identity-row">
-                  <span className="identity-key">Creative Studio</span>
-                  <span className="identity-val">Motionwork Production House</span>
+                  <span className="identity-key">{isBn ? 'শিক্ষা' : 'Education'}</span>
+                  <span className="identity-val">LL.B. (2019, Rajshahi) · SSC 2009</span>
                 </div>
                 <div className="identity-row">
-                  <span className="identity-key">Experience</span>
-                  <span className="identity-val">12+ Yrs Media &amp; Operations</span>
+                  <span className="identity-key">{isBn ? 'প্রতিষ্ঠান' : 'Studio'}</span>
+                  <span className="identity-val">Motion Work (CEO &amp; Director)</span>
+                </div>
+                <div className="identity-row">
+                  <span className="identity-key">{isBn ? 'মূল স্ট্যাক' : 'Core Stack'}</span>
+                  <span className="identity-val">Laravel · Flutter · PyQt5 · JUCE</span>
                 </div>
               </div>
 
               <div className="identity-footer">
-                <span>Gazipur, Bangladesh</span>
-                <span className="mono">Laravel · Flutter · SaaS</span>
+                <span>12+ Years Media &amp; Software</span>
+                <span className="mono">Gazipur · Dhaka</span>
               </div>
             </aside>
           </div>
 
-          {/* Metrics Strip */}
+          {/* Minimal Glass Metrics Strip */}
           <div className="metrics-grid">
             <div className="glass glass-spotlight metric-card" onMouseMove={handleSpotlight}>
               <div className="metric-icon-wrap">
                 <Code2 size={18} strokeWidth={1.6} />
               </div>
               <div>
-                <div className="metric-value">Laravel &amp; PHP</div>
-                <div className="metric-label">Web Apps &amp; SaaS</div>
+                <div className="metric-value">Laravel · PHP · Electron</div>
+                <div className="metric-label">{isBn ? 'ই-কমার্স ও SaaS সিস্টেম' : 'Full-Stack & Desktop'}</div>
               </div>
             </div>
 
@@ -420,18 +568,8 @@ export default function HomePage() {
                 <Smartphone size={18} strokeWidth={1.6} />
               </div>
               <div>
-                <div className="metric-value">Flutter &amp; Dart</div>
-                <div className="metric-label">Mobile Applications</div>
-              </div>
-            </div>
-
-            <div className="glass glass-spotlight metric-card" onMouseMove={handleSpotlight}>
-              <div className="metric-icon-wrap">
-                <Cpu size={18} strokeWidth={1.6} />
-              </div>
-              <div>
-                <div className="metric-value">Cursor AI</div>
-                <div className="metric-label">AI-Assisted Workflow</div>
+                <div className="metric-value">Flutter · PyQt5 · JUCE</div>
+                <div className="metric-label">{isBn ? 'অ্যাপ ও VST3 প্লাগইন' : 'Mobile & Audio DSP'}</div>
               </div>
             </div>
 
@@ -440,10 +578,142 @@ export default function HomePage() {
                 <Film size={18} strokeWidth={1.6} />
               </div>
               <div>
-                <div className="metric-value">12+ Years</div>
-                <div className="metric-label">Creative Production</div>
+                <div className="metric-value">~12 Years Studio</div>
+                <div className="metric-label">{isBn ? 'Motion Work ও GTV' : 'Direction, Color & Sound'}</div>
               </div>
             </div>
+
+            <div className="glass glass-spotlight metric-card" onMouseMove={handleSpotlight}>
+              <div className="metric-icon-wrap">
+                <GraduationCap size={18} strokeWidth={1.6} />
+              </div>
+              <div>
+                <div className="metric-value">LL.B. (2019)</div>
+                <div className="metric-label">{isBn ? 'আইন স্নাতক · এসএসসি ২০০৯' : 'Bachelor of Laws · SSC 09'}</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Experience & Creative Leadership */}
+        <section id="experience" className="section">
+          <div className="section-header">
+            <div>
+              <div className="section-eyebrow">{isBn ? 'কর্মজীবন ও নেতৃত্ব' : 'Background & Roles'}</div>
+              <h2 className="section-title">
+                {isBn ? 'পেশাগত অভিজ্ঞতা ও ভূমিকা (~১২ বছর)' : 'Experience & Creative Leadership (~12 Years)'}
+              </h2>
+            </div>
+          </div>
+
+          <div className="exp-grid">
+            <article className="glass glass-spotlight exp-card" onMouseMove={handleSpotlight}>
+              <div>
+                <div className="exp-head">
+                  <div>
+                    <h3 className="exp-org">Motion Work Creative Production House</h3>
+                    <div className="exp-role">
+                      {isBn
+                        ? 'প্রতিষ্ঠাতা, একক মালিক, সিইও এবং ডিরেক্টর'
+                        : 'Founder, Sole Proprietor, CEO & Director'}
+                    </div>
+                  </div>
+                  <span className="project-category">Gazipur &amp; Dhaka</span>
+                </div>
+                <p className="exp-desc" style={{ marginTop: '12px' }}>
+                  {isBn
+                    ? 'গাজীপুর চৌরাস্তা ও মগবাজার, ঢাকা শাখার মাধ্যমে ক্রিয়েটিভ ডিরেকশন, মিউজিক ভিডিও, কর্পোরেট ফিল্ম, অডিও প্রোডাকশন ও ডিজিটাল সিস্টেম পরিচালনা।'
+                    : 'Leading full-service creative direction, music videos, audio production, post-production, and digital builds across Gazipur Chowrasta and Moghbazar, Dhaka branches.'}
+                </p>
+              </div>
+              <div className="tag-row">
+                <span className="tag-pill">Founder &amp; CEO</span>
+                <span className="tag-pill">Gazipur Chowrasta</span>
+                <span className="tag-pill">Moghbazar, Dhaka</span>
+              </div>
+            </article>
+
+            <article className="glass glass-spotlight exp-card" onMouseMove={handleSpotlight}>
+              <div>
+                <div className="exp-head">
+                  <div>
+                    <h3 className="exp-org">Guardian Event Management &amp; Media Corp.</h3>
+                    <div className="exp-role">
+                      {isBn
+                        ? 'ক্রিয়েটিভ ডিরেক্টর, ভিডিও/অডিও প্রডিউসার ও সফটওয়্যার ডেভেলপার'
+                        : 'Creative Director, Designer, Video/Audio Producer & Software Dev'}
+                    </div>
+                  </div>
+                  <div className="project-icon-box">
+                    <Briefcase size={16} strokeWidth={1.6} />
+                  </div>
+                </div>
+                <p className="exp-desc" style={{ marginTop: '12px' }}>
+                  {isBn
+                    ? 'ইভেন্ট ও কর্পোরেট মিডিয়ার ক্রিয়েটিভ ডিরেকশন, গ্রাফিক ডিজাইন, ভিডিও এডিটিং, অডিও প্রোডাকশন এবং সফটওয়্যার সমাধান উন্নয়ন।'
+                    : 'Overseeing creative direction, graphic design, multi-camera event video editing, audio production, and custom software engineering.'}
+                </p>
+              </div>
+              <div className="tag-row">
+                <span className="tag-pill">Creative Director</span>
+                <span className="tag-pill">Audio &amp; Video</span>
+                <span className="tag-pill">Software Dev</span>
+              </div>
+            </article>
+
+            <article className="glass glass-spotlight exp-card" onMouseMove={handleSpotlight}>
+              <div>
+                <div className="exp-head">
+                  <div>
+                    <h3 className="exp-org">Gazi TV (gtv)</h3>
+                    <div className="exp-role">
+                      {isBn ? 'সাবেক সিনিয়র ভিডিও এডিটর' : 'Former Senior Video Editor'}
+                    </div>
+                  </div>
+                  <div className="project-icon-box">
+                    <Tv size={16} strokeWidth={1.6} />
+                  </div>
+                </div>
+                <p className="exp-desc" style={{ marginTop: '12px' }}>
+                  {isBn
+                    ? 'জাতীয় টেলিভিশন সম্প্রচারে হাই-স্পিড পোস্ট-প্রোডাকশন, প্রোগ্রাম এডিটিং, কালার ও ব্রডকাস্ট স্ট্যান্ডার্ড ফিনিশিং।'
+                    : 'Delivered broadcast television post-production, high-turnaround program editing, finishing, and visual storytelling at national scale.'}
+                </p>
+              </div>
+              <div className="tag-row">
+                <span className="tag-pill">Broadcast TV</span>
+                <span className="tag-pill">Senior Editor</span>
+                <span className="tag-pill">Post-Production</span>
+              </div>
+            </article>
+
+            <article className="glass glass-spotlight exp-card" onMouseMove={handleSpotlight}>
+              <div>
+                <div className="exp-head">
+                  <div>
+                    <h3 className="exp-org">
+                      {isBn ? 'অন্যান্য উদ্যোগ ও সহযোগিতা' : 'Ventures, Studios & Collaborations'}
+                    </h3>
+                    <div className="exp-role">
+                      B Creation · The Creative Team Bangladesh · Sound Place
+                    </div>
+                  </div>
+                  <div className="project-icon-box">
+                    <Layers size={16} strokeWidth={1.6} />
+                  </div>
+                </div>
+                <p className="exp-desc" style={{ marginTop: '12px' }}>
+                  {isBn
+                    ? 'বি ক্রিয়েশন (আলাদা প্রতিষ্ঠান), দা ক্রিয়েটিভ টিম বাংলাদেশ, Sound Place (ভোকাল ও অডিও প্রোডাকশন স্টুডিও), গান বাক্স মিউজিক এবং PosterMyWall-এ টেমপ্লেট প্রকাশনা।'
+                    : 'Collaborating across B Creation (independent entity), The Creative Team Bangladesh, Sound Place (vocal & audio studio), Gaan Baksho Music, and template publishing on PosterMyWall.'}
+                </p>
+              </div>
+              <div className="tag-row">
+                <span className="tag-pill">Sound Place</span>
+                <span className="tag-pill">Gaan Baksho Music</span>
+                <span className="tag-pill">PosterMyWall</span>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -451,8 +721,10 @@ export default function HomePage() {
         <section id="projects" className="section">
           <div className="section-header">
             <div>
-              <div className="section-eyebrow">Selected Work</div>
-              <h2 className="section-title">Active &amp; Featured Projects</h2>
+              <div className="section-eyebrow">{isBn ? 'নির্বাচিত কাজ' : 'Selected Work'}</div>
+              <h2 className="section-title">
+                {isBn ? 'উল্লেখযোগ্য প্রজেক্ট ও লাইভ কাজ' : 'Featured Projects & Live Deployments'}
+              </h2>
             </div>
 
             <div className="filter-bar" role="tablist" aria-label="Filter projects">
@@ -463,7 +735,7 @@ export default function HomePage() {
                   onClick={() => setActiveFilter(filter.id)}
                   className={`filter-pill ${activeFilter === filter.id ? 'active' : ''}`}
                 >
-                  {filter.label}
+                  {isBn ? filter.labelBn : filter.labelEn}
                 </button>
               ))}
             </div>
@@ -492,7 +764,7 @@ export default function HomePage() {
                     </div>
                   </div>
                   <h3 className="project-name">{project.name}</h3>
-                  <p className="project-desc">{project.summary}</p>
+                  <p className="project-desc">{isBn ? project.summaryBn : project.summary}</p>
                 </div>
 
                 <div className="tag-row">
@@ -507,12 +779,14 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Capabilities & Creative Studio */}
+        {/* Tech Stack, AI Workflow & Creative Studio + Hardware */}
         <section id="capabilities" className="section">
           <div className="section-header">
             <div>
-              <div className="section-eyebrow">Expertise</div>
-              <h2 className="section-title">Tech Stack &amp; Creative Studio</h2>
+              <div className="section-eyebrow">{isBn ? 'দক্ষতা ও প্রযুক্তি' : 'Capabilities & Gear'}</div>
+              <h2 className="section-title">
+                {isBn ? 'টেকনোলজি, AI ও স্টুডিও স্ট্যাক' : 'Tech Stack, AI Workflow & Studio Rig'}
+              </h2>
             </div>
           </div>
 
@@ -520,42 +794,69 @@ export default function HomePage() {
             <div className="glass glass-spotlight panel-card" onMouseMove={handleSpotlight}>
               <h3 className="panel-title">
                 <Code2 size={18} strokeWidth={1.6} />
-                <span>Engineering &amp; Current Focus</span>
+                <span>{isBn ? 'সফটওয়্যার ও ফুল-স্ট্যাক ডেভেলপমেন্ট' : 'Software, Desktop & AI Workflow'}</span>
               </h3>
 
               <div className="stack-row">
-                <div className="stack-label">Backend &amp; Web</div>
+                <div className="stack-label">{isBn ? 'ওয়েব, অ্যাপ ও ডেস্কটপ' : 'Web, Mobile & Desktop'}</div>
                 <div className="tag-row">
-                  <span className="tag-pill">Laravel</span>
-                  <span className="tag-pill">PHP</span>
-                  <span className="tag-pill">Web Design</span>
-                  <span className="tag-pill">SaaS Architecture</span>
+                  {[
+                    'PHP',
+                    'Laravel',
+                    'MySQL',
+                    'Flutter',
+                    'Dart',
+                    'SQLite',
+                    'Python (PyQt5)',
+                    'C++ (JUCE)',
+                    'Electron.js',
+                    'Tailwind CSS',
+                  ].map((item) => (
+                    <span key={item} className="tag-pill">
+                      {item}
+                    </span>
+                  ))}
                 </div>
               </div>
 
               <div className="stack-row">
-                <div className="stack-label">Mobile &amp; Workflow</div>
+                <div className="stack-label">{isBn ? 'AI টুলস ও ওয়ার্কফ্লো' : 'AI Tools & Agentic Workflow'}</div>
                 <div className="tag-row">
-                  <span className="tag-pill">Flutter</span>
-                  <span className="tag-pill">Dart</span>
-                  <span className="tag-pill">Cursor AI</span>
-                  <span className="tag-pill">Vibe Coding</span>
-                  <span className="tag-pill">Git / GitHub</span>
+                  {[
+                    'Google Antigravity',
+                    'Cursor',
+                    'Windsurf',
+                    'Qoder',
+                    'Claude Code',
+                    'OpenAI Codex',
+                    'Suno AI',
+                    'Google Flow',
+                    'ElevenLabs',
+                    'Higgsfield AI',
+                  ].map((item) => (
+                    <span key={item} className="tag-pill">
+                      {item}
+                    </span>
+                  ))}
                 </div>
               </div>
 
               <ul className="divider-list">
                 <li>
                   <Check size={16} strokeWidth={1.7} />
-                  <span>Building reliable Laravel and Flutter apps for business operations.</span>
+                  <span>
+                    {isBn
+                      ? 'cavalier.bd, desherbazar.bd (ফাইজান-এর অফিসিয়াল পণ্য), ecommerce.truegentfashion.com এবং motionwork-tali.top ডেভেলপমেন্ট।'
+                      : 'Production web builds: cavalier.bd, desherbazar.bd (official Faizan products), ecommerce.truegentfashion.com & motionwork-tali.top.'}
+                  </span>
                 </li>
                 <li>
                   <Check size={16} strokeWidth={1.7} />
-                  <span>Developing PharmaPath, Tally Book, ProfitPal, and E-commerce SaaS.</span>
-                </li>
-                <li>
-                  <Check size={16} strokeWidth={1.7} />
-                  <span>Applying structured system design across ongoing product milestones.</span>
+                  <span>
+                    {isBn
+                      ? 'GH Network ISP ম্যানেজমেন্ট পোর্টাল, Echom মাল্টি-টেন্যান্ট SaaS এবং অফলাইন-ফার্স্ট Flutter + SQLite অ্যাপ।'
+                      : 'GH Network ISP Management Portal, Echom multi-tenant SaaS, and offline-first Flutter + SQLite apps.'}
+                  </span>
                 </li>
               </ul>
             </div>
@@ -566,37 +867,72 @@ export default function HomePage() {
               onMouseMove={handleSpotlight}
             >
               <h3 className="panel-title">
-                <Film size={18} strokeWidth={1.6} />
-                <span>Creative &amp; Media Background</span>
+                <Camera size={18} strokeWidth={1.6} />
+                <span>{isBn ? 'ভিডিও, অডিও ও হার্ডওয়্যার গিয়ার' : 'Video, Audio & Cinema Hardware'}</span>
               </h3>
 
               <div className="stack-row">
-                <div className="stack-label">Production &amp; Post-Production (12+ Years)</div>
+                <div className="stack-label">{isBn ? 'ক্রিয়েটিভ ভূমিকা' : 'Creative Disciplines'}</div>
                 <div className="tag-row">
-                  <span className="tag-pill">DaVinci Resolve</span>
-                  <span className="tag-pill">After Effects</span>
-                  <span className="tag-pill">Cubase</span>
-                  <span className="tag-pill">Video Editing</span>
-                  <span className="tag-pill">Direction</span>
-                  <span className="tag-pill">Motion Graphics</span>
-                  <span className="tag-pill">Sound Design</span>
+                  {[
+                    'Creative Director',
+                    'Video Director',
+                    'Video Editor',
+                    'Colorist',
+                    '2D Motion Graphics',
+                    'Sound Designer',
+                    'Graphic Designer',
+                    'Camera & Drone Operator',
+                    'Scriptwriter',
+                  ].map((item) => (
+                    <span key={item} className="tag-pill">
+                      {item}
+                    </span>
+                  ))}
                 </div>
               </div>
 
-              <ul className="divider-list">
-                <li>
-                  <Check size={16} strokeWidth={1.7} />
-                  <span>
-                    <strong>Motionwork Production House:</strong> Video direction and audio-visual production credits including নাইওরের পালকি (2025) and মাঝে মাঝে মাঝ রাতে (2026).
-                  </span>
-                </li>
-                <li>
-                  <Check size={16} strokeWidth={1.7} />
-                  <span>
-                    <strong>Digital Catalog:</strong> Releases across Spotify, Apple Music, YouTube Music, and Audiomack (Durjog, Surah Al-Waqiah, Surah Ar-Rahman, Surah Hashr).
-                  </span>
-                </li>
-              </ul>
+              <div className="stack-row">
+                <div className="stack-label">{isBn ? 'সফটওয়্যার ও প্লাগইন' : 'Post-Production & DAWs'}</div>
+                <div className="tag-row">
+                  {[
+                    'DaVinci Resolve Studio',
+                    'Adobe Premiere Pro',
+                    'After Effects (Element 3D, Saber)',
+                    'Remotion',
+                    'Photoshop',
+                    'Illustrator',
+                    'Cubase Pro 15',
+                    'Studio One Pro 7',
+                    'Fender Studio Pro',
+                    'Omnisphere 2',
+                    'iZotope Ozone 9',
+                  ].map((item) => (
+                    <span key={item} className="tag-pill">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="stack-row">
+                <div className="stack-label">{isBn ? 'ক্যামেরা, ড্রোন ও অডিও গিয়ার' : 'Hardware & Studio Rig'}</div>
+                <div className="tag-row">
+                  {[
+                    'Sony A7 IV',
+                    'Sony ZV-E10 Mark II (24 / 50 / 85mm)',
+                    'DJI RS 5 Pro',
+                    'DJI Ronin SC 2',
+                    'DJI Mavic Air 2',
+                    'Universal Audio Volt 1',
+                    'Audient Interface',
+                  ].map((item) => (
+                    <span key={item} className="tag-pill">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
 
@@ -610,7 +946,35 @@ export default function HomePage() {
             >
               <span className="link-tile-left">
                 <Github size={16} strokeWidth={1.6} />
-                <span>GitHub</span>
+                <span>GitHub (@Shahinrezasifat2026)</span>
+              </span>
+              <ArrowUpRight size={15} className="link-tile-arrow" />
+            </a>
+
+            <a
+              href="https://www.facebook.com/Shahin.Reza.Sifat1997/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass glass-interactive glass-spotlight link-tile"
+              onMouseMove={handleSpotlight}
+            >
+              <span className="link-tile-left">
+                <Globe size={16} strokeWidth={1.6} />
+                <span>Facebook (Shahin.Reza.Sifat1997)</span>
+              </span>
+              <ArrowUpRight size={15} className="link-tile-arrow" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/@SHAHINREZASIFAT2025"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass glass-interactive glass-spotlight link-tile"
+              onMouseMove={handleSpotlight}
+            >
+              <span className="link-tile-left">
+                <Youtube size={16} strokeWidth={1.6} />
+                <span>YouTube (@SHAHINREZASIFAT2025)</span>
               </span>
               <ArrowUpRight size={15} className="link-tile-arrow" />
             </a>
@@ -644,15 +1008,15 @@ export default function HomePage() {
             </a>
 
             <a
-              href="https://www.youtube.com/channel/UC43X4H4ZgrEjVfpgfwYxq9w"
+              href="https://audiomack.com/shahin-reza-sifat"
               target="_blank"
               rel="noopener noreferrer"
               className="glass glass-interactive glass-spotlight link-tile"
               onMouseMove={handleSpotlight}
             >
               <span className="link-tile-left">
-                <Youtube size={16} strokeWidth={1.6} />
-                <span>YouTube</span>
+                <Cpu size={16} strokeWidth={1.6} />
+                <span>Audiomack</span>
               </span>
               <ArrowUpRight size={15} className="link-tile-arrow" />
             </a>
@@ -660,12 +1024,12 @@ export default function HomePage() {
         </section>
 
         <footer className="footer">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
             <MapPin size={15} strokeWidth={1.6} />
-            <span className="footer-strong">Shahin Reza Sifat</span>
-            <span>· Gazipur, Bangladesh</span>
+            <span className="footer-strong">SM Shahin Reza Sifat (Sifat)</span>
+            <span>· Gazipur Chowrasta &amp; Moghbazar, Dhaka · Hometown: Kurigram</span>
           </div>
-          <div>Laravel · Flutter · Cursor AI · Creative Production</div>
+          <div>Motion Work · Laravel · Flutter · DaVinci Studio · Cubase 15</div>
         </footer>
       </main>
 
@@ -700,7 +1064,7 @@ export default function HomePage() {
             </div>
 
             <p className="project-desc" style={{ marginBottom: '16px' }}>
-              {selectedProject.details}
+              {isBn ? selectedProject.detailsBn : selectedProject.details}
             </p>
 
             <ul className="divider-list" style={{ marginBottom: '18px' }}>
@@ -743,7 +1107,7 @@ export default function HomePage() {
               }}
             >
               <span style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
-                Quick Actions
+                {isBn ? 'কুইক ন্যাভিগেশন' : 'Quick Actions'}
               </span>
               <button
                 type="button"
@@ -786,7 +1150,22 @@ export default function HomePage() {
                 <span className="cmd-item-meta">Language</span>
               </button>
 
-              {PROJECTS.slice(0, 4).map((p) => (
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  className="cmd-item"
+                  onClick={() => setCmdOpen(false)}
+                >
+                  <span className="cmd-item-left">
+                    <Layers size={15} />
+                    <span>Jump to {isBn ? item.labelBn : item.labelEn}</span>
+                  </span>
+                  <span className="cmd-item-meta">Section</span>
+                </a>
+              ))}
+
+              {PROJECTS.slice(0, 3).map((p) => (
                 <button
                   key={p.id}
                   type="button"
@@ -813,7 +1192,35 @@ export default function HomePage() {
               >
                 <span className="cmd-item-left">
                   <Github size={16} />
-                  <span>Open GitHub Profile</span>
+                  <span>Open GitHub</span>
+                </span>
+                <ArrowUpRight size={14} className="cmd-item-meta" />
+              </a>
+
+              <a
+                href="https://www.facebook.com/Shahin.Reza.Sifat1997/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cmd-item"
+                onClick={() => setCmdOpen(false)}
+              >
+                <span className="cmd-item-left">
+                  <Globe size={16} />
+                  <span>Open Facebook</span>
+                </span>
+                <ArrowUpRight size={14} className="cmd-item-meta" />
+              </a>
+
+              <a
+                href="https://www.youtube.com/@SHAHINREZASIFAT2025"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cmd-item"
+                onClick={() => setCmdOpen(false)}
+              >
+                <span className="cmd-item-left">
+                  <Youtube size={16} />
+                  <span>Open YouTube (@SHAHINREZASIFAT2025)</span>
                 </span>
                 <ArrowUpRight size={14} className="cmd-item-meta" />
               </a>

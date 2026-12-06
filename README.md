@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-v3.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light-v3.svg" /><img src="./assets/hero-banner-v3.svg" alt="SM Shahin Reza Sifat — Creative Director, Full-Stack & Flutter Developer, Audio/Video Producer" width="100%" /></picture></a>
+<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-v4.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light-v4.svg" /><img src="./assets/hero-banner-v4.svg" alt="SM Shahin Reza Sifat — Creative Director, Full-Stack &amp; Flutter Developer, Audio/Video Producer" width="100%" /></picture></a>
 
 <br /><br />
 
-<a href="https://github.com/Shahinrezasifat2026"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;<a href="https://www.facebook.com/Shahin.Reza.Sifat1997/"><img src="https://img.shields.io/badge/Facebook-0F172A?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" /></a>&nbsp;<a href="https://www.youtube.com/@SHAHINREZASIFAT2025"><img src="https://img.shields.io/badge/YouTube-0F172A?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>&nbsp;<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=10B981" alt="Live Portfolio" /></a>
+<a href="https://github.com/Shahinrezasifat2026"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;<a href="https://www.facebook.com/Shahin.Reza.Sifat1997/"><img src="https://img.shields.io/badge/Facebook-18181B?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>&nbsp;<a href="https://www.youtube.com/@SHAHINREZASIFAT2025"><img src="https://img.shields.io/badge/YouTube-18181B?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>&nbsp;<a href="https://shahinrezasifat2026.github.io/Shahinrezasifat2026/"><img src="https://img.shields.io/badge/Live%20Portfolio-18181B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Live Portfolio" /></a>
 <br />
-<a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq"><img src="https://img.shields.io/badge/Spotify-0F172A?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Spotify" /></a>&nbsp;<a href="https://music.apple.com/artist/shahin-reza-sifat/1707159506"><img src="https://img.shields.io/badge/Apple%20Music-0F172A?style=for-the-badge&logo=applemusic&logoColor=FA243C" alt="Apple Music" /></a>&nbsp;<a href="https://audiomack.com/shahin-reza-sifat"><img src="https://img.shields.io/badge/Audiomack-0F172A?style=for-the-badge&logo=audiomack&logoColor=FFA200" alt="Audiomack" /></a>
+<a href="https://open.spotify.com/artist/33JegyKUy1JZO2sZqcv2fq"><img src="https://img.shields.io/badge/Spotify-18181B?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>&nbsp;<a href="https://music.apple.com/artist/shahin-reza-sifat/1707159506"><img src="https://img.shields.io/badge/Apple%20Music-18181B?style=for-the-badge&logo=applemusic&logoColor=white" alt="Apple Music" /></a>&nbsp;<a href="https://audiomack.com/shahin-reza-sifat"><img src="https://img.shields.io/badge/Audiomack-18181B?style=for-the-badge&logo=audiomack&logoColor=white" alt="Audiomack" /></a>
 
 </div>
 
@@ -48,9 +48,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-showcase-v3.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-showcase-light-v3.svg" />
-    <img src="./assets/stats-showcase-v3.svg" alt="Core Capabilities" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-showcase-v4.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-showcase-light-v4.svg" />
+    <img src="./assets/stats-showcase-v4.svg" alt="Core Capabilities" width="100%" />
   </picture>
 </div>
 
@@ -60,9 +60,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-showcase-v3.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-showcase-light-v3.svg" />
-    <img src="./assets/projects-showcase-v3.svg" alt="Featured Projects and Studio Work" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-showcase-v4.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-showcase-light-v4.svg" />
+    <img src="./assets/projects-showcase-v4.svg" alt="Featured Projects and Studio Work" width="100%" />
   </picture>
 </div>
 
@@ -93,50 +93,50 @@
 
 <br />
 
-### Tech Stack, AI Workflow &amp; Studio Gear
+### Tech Stack, Workflow &amp; Studio Gear
 
 <div align="center">
 
 <p><strong>Software, App &amp; Desktop Engineering</strong></p>
 
-<img src="https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-<img src="https://img.shields.io/badge/Laravel-0F172A?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-<img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
-<img src="https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
-<img src="https://img.shields.io/badge/Python%20(PyQt5)-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python PyQt5" />
-<img src="https://img.shields.io/badge/C%2B%2B%20(JUCE)-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++ JUCE" />
-<img src="https://img.shields.io/badge/Electron.js-0F172A?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron.js" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Laravel-18181B?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Flutter-18181B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-18181B?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/SQLite-18181B?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Python%20(PyQt5)-18181B?style=for-the-badge&logo=python&logoColor=white" alt="Python PyQt5" />
+<img src="https://img.shields.io/badge/C%2B%2B%20(JUCE)-18181B?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ JUCE" />
+<img src="https://img.shields.io/badge/Electron.js-18181B?style=for-the-badge&logo=electron&logoColor=white" alt="Electron.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-18181B?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 
 <br /><br />
 
-<p><strong>AI Tools &amp; Agentic Workflow</strong></p>
+<p><strong>AI Tools &amp; Workflow</strong></p>
 
-<img src="https://img.shields.io/badge/Google%20Antigravity-0F172A?style=for-the-badge&logo=google&logoColor=10B981" alt="Google Antigravity" />
-<img src="https://img.shields.io/badge/Cursor-0F172A?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-<img src="https://img.shields.io/badge/Windsurf-0F172A?style=for-the-badge&logo=windsurf&logoColor=09B6A2" alt="Windsurf" />
-<img src="https://img.shields.io/badge/Claude%20Code-0F172A?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code" />
-<img src="https://img.shields.io/badge/OpenAI%20Codex-0F172A?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
-<img src="https://img.shields.io/badge/Qoder-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" alt="Qoder" />
-<img src="https://img.shields.io/badge/Suno%20AI-0F172A?style=for-the-badge&logo=musicbrainz&logoColor=F59E0B" alt="Suno AI" />
-<img src="https://img.shields.io/badge/ElevenLabs-0F172A?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
-<img src="https://img.shields.io/badge/Google%20Flow-0F172A?style=for-the-badge&logo=google&logoColor=38BDF8" alt="Google Flow" />
-<img src="https://img.shields.io/badge/Higgsfield%20AI-0F172A?style=for-the-badge&logo=openai&logoColor=A78BFA" alt="Higgsfield AI" />
+<img src="https://img.shields.io/badge/Google%20Antigravity-18181B?style=for-the-badge" alt="Google Antigravity" />
+<img src="https://img.shields.io/badge/Cursor-18181B?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+<img src="https://img.shields.io/badge/Windsurf-18181B?style=for-the-badge" alt="Windsurf" />
+<img src="https://img.shields.io/badge/Claude%20Code-18181B?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/OpenAI%20Codex-18181B?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+<img src="https://img.shields.io/badge/Qoder-18181B?style=for-the-badge" alt="Qoder" />
+<img src="https://img.shields.io/badge/Suno%20AI-18181B?style=for-the-badge" alt="Suno AI" />
+<img src="https://img.shields.io/badge/ElevenLabs-18181B?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
+<img src="https://img.shields.io/badge/Google%20Flow-18181B?style=for-the-badge" alt="Google Flow" />
+<img src="https://img.shields.io/badge/Higgsfield%20AI-18181B?style=for-the-badge" alt="Higgsfield AI" />
 
 <br /><br />
 
 <p><strong>Video, Audio &amp; Post-Production Software</strong></p>
 
-<img src="https://img.shields.io/badge/DaVinci%20Resolve%20Studio-0F172A?style=for-the-badge&logo=davinciresolve&logoColor=FF5C5C" alt="DaVinci Resolve Studio" />
-<img src="https://img.shields.io/badge/Premiere%20Pro-0F172A?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF" alt="Adobe Premiere Pro" />
-<img src="https://img.shields.io/badge/After%20Effects-0F172A?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF" alt="Adobe After Effects" />
-<img src="https://img.shields.io/badge/Photoshop-0F172A?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Adobe Photoshop" />
-<img src="https://img.shields.io/badge/Illustrator-0F172A?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00" alt="Adobe Illustrator" />
-<img src="https://img.shields.io/badge/Remotion-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="Remotion" />
-<img src="https://img.shields.io/badge/Cubase%20Pro%2015-0F172A?style=for-the-badge&logo=steinberg&logoColor=F59E0B" alt="Steinberg Cubase Pro 15" />
-<img src="https://img.shields.io/badge/Studio%20One%20Pro%207-0F172A?style=for-the-badge&logo=presonus&logoColor=38BDF8" alt="PreSonus Studio One Pro 7" />
+<img src="https://img.shields.io/badge/DaVinci%20Resolve%20Studio-18181B?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve Studio" />
+<img src="https://img.shields.io/badge/Premiere%20Pro-18181B?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro" />
+<img src="https://img.shields.io/badge/After%20Effects-18181B?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="Adobe After Effects" />
+<img src="https://img.shields.io/badge/Photoshop-18181B?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
+<img src="https://img.shields.io/badge/Illustrator-18181B?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
+<img src="https://img.shields.io/badge/Remotion-18181B?style=for-the-badge&logo=react&logoColor=white" alt="Remotion" />
+<img src="https://img.shields.io/badge/Cubase%20Pro%2015-18181B?style=for-the-badge&logo=steinberg&logoColor=white" alt="Steinberg Cubase Pro 15" />
+<img src="https://img.shields.io/badge/Studio%20One%20Pro%207-18181B?style=for-the-badge&logo=presonus&logoColor=white" alt="PreSonus Studio One Pro 7" />
 
 </div>
 
@@ -153,4 +153,4 @@
 
 <br />
 
-<div align="center"><a href="https://github.com/Shahinrezasifat2026"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner-v3.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light-v3.svg" /><img src="./assets/footer-banner-v3.svg" alt="SM Shahin Reza Sifat — Motion Work Creative Production House" width="100%" /></picture></a></div>
+<div align="center"><a href="https://github.com/Shahinrezasifat2026"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner-v4.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light-v4.svg" /><img src="./assets/footer-banner-v4.svg" alt="SM Shahin Reza Sifat — Motion Work Creative Production House" width="100%" /></picture></a></div>
